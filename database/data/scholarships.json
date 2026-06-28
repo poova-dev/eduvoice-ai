@@ -1,0 +1,302 @@
+[
+  {
+    "id": "col_ceg_sc_scholarship",
+    "college_id": "col_ceg",
+    "scholarship_name": "Post-Matric Scholarship Scheme for SC/ST Students",
+    "eligibility_criteria": "SC/ST candidates with family annual income less than ₹2.5 Lakhs.",
+    "category": "reserved",
+    "amount": 10000,
+    "application_deadline": "2026-10-31",
+    "description": "Covers tuition fees and provides maintenance allowance for eligible reserved students."
+  },
+  {
+    "id": "col_ceg_merit_scholarship",
+    "college_id": "col_ceg",
+    "scholarship_name": "Institution Merit Cum Means Scholarship",
+    "eligibility_criteria": "Students with CGPA > 8.5 and family income less than ₹3 Lakhs.",
+    "category": "merit",
+    "amount": 25000,
+    "application_deadline": "2026-09-15",
+    "description": "Awarded to meritorious students who require financial aid."
+  },
+  {
+    "id": "col_mit_sc_scholarship",
+    "college_id": "col_mit",
+    "scholarship_name": "Post-Matric Scholarship Scheme for SC/ST Students",
+    "eligibility_criteria": "SC/ST candidates with family annual income less than ₹2.5 Lakhs.",
+    "category": "reserved",
+    "amount": 10000,
+    "application_deadline": "2026-10-31",
+    "description": "Covers tuition fees and provides maintenance allowance for eligible reserved students."
+  },
+  {
+    "id": "col_mit_merit_scholarship",
+    "college_id": "col_mit",
+    "scholarship_name": "Institution Merit Cum Means Scholarship",
+    "eligibility_criteria": "Students with CGPA > 8.5 and family income less than ₹3 Lakhs.",
+    "category": "merit",
+    "amount": 25000,
+    "application_deadline": "2026-09-15",
+    "description": "Awarded to meritorious students who require financial aid."
+  },
+  {
+    "id": "col_psg_sc_scholarship",
+    "college_id": "col_psg",
+    "scholarship_name": "Post-Matric Scholarship Scheme for SC/ST Students",
+    "eligibility_criteria": "SC/ST candidates with family annual income less than ₹2.5 Lakhs.",
+    "category": "reserved",
+    "amount": 75000,
+    "application_deadline": "2026-10-31",
+    "description": "Covers tuition fees and provides maintenance allowance for eligible reserved students."
+  },
+  {
+    "id": "col_psg_merit_scholarship",
+    "college_id": "col_psg",
+    "scholarship_name": "Institution Merit Cum Means Scholarship",
+    "eligibility_criteria": "Students with CGPA > 8.5 and family income less than ₹3 Lakhs.",
+    "category": "merit",
+    "amount": 25000,
+    "application_deadline": "2026-09-15",
+    "description": "Awarded to meritorious students who require financial aid."
+  },
+  {
+    "id": "col_ssn_sc_scholarship",
+    "college_id": "col_ssn",
+    "scholarship_name": "Post-Matric Scholarship Scheme for SC/ST Students",
+    "eligibility_criteria": "SC/ST candidates with family annual income less than ₹2.5 Lakhs.",
+    "category": "reserved",
+    "amount": 75000,
+    "application_deadline": "2026-10-31",
+    "description": "Covers tuition fees and provides maintenance allowance for eligible reserved students."
+  },
+  {
+    "id": "col_ssn_merit_scholarship",
+    "college_id": "col_ssn",
+    "scholarship_name": "Institution Merit Cum Means Scholarship",
+    "eligibility_criteria": "Students with CGPA > 8.5 and family income less than ₹3 Lakhs.",
+    "category": "merit",
+    "amount": 25000,
+    "application_deadline": "2026-09-15",
+    "description": "Awarded to meritorious students who require financial aid."
+  },
+  {
+    "id": "col_tce_sc_scholarship",
+    "college_id": "col_tce",
+    "scholarship_name": "Post-Matric Scholarship Scheme for SC/ST Students",
+    "eligibility_criteria": "SC/ST candidates with family annual income less than ₹2.5 Lakhs.",
+    "category": "reserved",
+    "amount": 75000,
+    "application_deadline": "2026-10-31",
+    "description": "Covers tuition fees and provides maintenance allowance for eligible reserved students."
+  },
+  {
+    "id": "col_tce_merit_scholarship",
+    "college_id": "col_tce",
+    "scholarship_name": "Institution Merit Cum Means Scholarship",
+    "eligibility_criteria": "Students with CGPA > 8.5 and family income less than ₹3 Lakhs.",
+    "category": "merit",
+    "amount": 25000,
+    "application_deadline": "2026-09-15",
+    "description": "Awarded to meritorious students who require financial aid."
+  },
+  {
+    "id": "col_cit_cbe_sc_scholarship",
+    "college_id": "col_cit_cbe",
+    "scholarship_name": "Post-Matric Scholarship Scheme for SC/ST Students",
+    "eligibility_criteria": "SC/ST candidates with family annual income less than ₹2.5 Lakhs.",
+    "category": "reserved",
+    "amount": 75000,
+    "application_deadline": "2026-10-31",
+    "description": "Covers tuition fees and provides maintenance allowance for eligible reserved students."
+  },
+  {
+    "id": "col_cit_cbe_merit_scholarship",
+    "college_id": "col_cit_cbe",
+    "scholarship_name": "Institution Merit Cum Means Scholarship",
+    "eligibility_criteria": "Students with CGPA > 8.5 and family income less than ₹3 Lakhs.",
+    "category": "merit",
+    "amount": 25000,
+    "application_deadline": "2026-09-15",
+    "description": "Awarded to meritorious students who require financial aid."
+  },
+  {
+    "id": "col_gct_cbe_sc_scholarship",
+    "college_id": "col_gct_cbe",
+    "scholarship_name": "Post-Matric Scholarship Scheme for SC/ST Students",
+    "eligibility_criteria": "SC/ST candidates with family annual income less than ₹2.5 Lakhs.",
+    "category": "reserved",
+    "amount": 10000,
+    "application_deadline": "2026-10-31",
+    "description": "Covers tuition fees and provides maintenance allowance for eligible reserved students."
+  },
+  {
+    "id": "col_gct_cbe_merit_scholarship",
+    "college_id": "col_gct_cbe",
+    "scholarship_name": "Institution Merit Cum Means Scholarship",
+    "eligibility_criteria": "Students with CGPA > 8.5 and family income less than ₹3 Lakhs.",
+    "category": "merit",
+    "amount": 25000,
+    "application_deadline": "2026-09-15",
+    "description": "Awarded to meritorious students who require financial aid."
+  },
+  {
+    "id": "col_kct_sc_scholarship",
+    "college_id": "col_kct",
+    "scholarship_name": "Post-Matric Scholarship Scheme for SC/ST Students",
+    "eligibility_criteria": "SC/ST candidates with family annual income less than ₹2.5 Lakhs.",
+    "category": "reserved",
+    "amount": 75000,
+    "application_deadline": "2026-10-31",
+    "description": "Covers tuition fees and provides maintenance allowance for eligible reserved students."
+  },
+  {
+    "id": "col_kct_merit_scholarship",
+    "college_id": "col_kct",
+    "scholarship_name": "Institution Merit Cum Means Scholarship",
+    "eligibility_criteria": "Students with CGPA > 8.5 and family income less than ₹3 Lakhs.",
+    "category": "merit",
+    "amount": 25000,
+    "application_deadline": "2026-09-15",
+    "description": "Awarded to meritorious students who require financial aid."
+  },
+  {
+    "id": "col_cit_chn_sc_scholarship",
+    "college_id": "col_cit_chn",
+    "scholarship_name": "Post-Matric Scholarship Scheme for SC/ST Students",
+    "eligibility_criteria": "SC/ST candidates with family annual income less than ₹2.5 Lakhs.",
+    "category": "reserved",
+    "amount": 75000,
+    "application_deadline": "2026-10-31",
+    "description": "Covers tuition fees and provides maintenance allowance for eligible reserved students."
+  },
+  {
+    "id": "col_cit_chn_merit_scholarship",
+    "college_id": "col_cit_chn",
+    "scholarship_name": "Institution Merit Cum Means Scholarship",
+    "eligibility_criteria": "Students with CGPA > 8.5 and family income less than ₹3 Lakhs.",
+    "category": "merit",
+    "amount": 25000,
+    "application_deadline": "2026-09-15",
+    "description": "Awarded to meritorious students who require financial aid."
+  },
+  {
+    "id": "col_rec_sc_scholarship",
+    "college_id": "col_rec",
+    "scholarship_name": "Post-Matric Scholarship Scheme for SC/ST Students",
+    "eligibility_criteria": "SC/ST candidates with family annual income less than ₹2.5 Lakhs.",
+    "category": "reserved",
+    "amount": 75000,
+    "application_deadline": "2026-10-31",
+    "description": "Covers tuition fees and provides maintenance allowance for eligible reserved students."
+  },
+  {
+    "id": "col_rec_merit_scholarship",
+    "college_id": "col_rec",
+    "scholarship_name": "Institution Merit Cum Means Scholarship",
+    "eligibility_criteria": "Students with CGPA > 8.5 and family income less than ₹3 Lakhs.",
+    "category": "merit",
+    "amount": 25000,
+    "application_deadline": "2026-09-15",
+    "description": "Awarded to meritorious students who require financial aid."
+  },
+  {
+    "id": "col_mepco_sc_scholarship",
+    "college_id": "col_mepco",
+    "scholarship_name": "Post-Matric Scholarship Scheme for SC/ST Students",
+    "eligibility_criteria": "SC/ST candidates with family annual income less than ₹2.5 Lakhs.",
+    "category": "reserved",
+    "amount": 75000,
+    "application_deadline": "2026-10-31",
+    "description": "Covers tuition fees and provides maintenance allowance for eligible reserved students."
+  },
+  {
+    "id": "col_mepco_merit_scholarship",
+    "college_id": "col_mepco",
+    "scholarship_name": "Institution Merit Cum Means Scholarship",
+    "eligibility_criteria": "Students with CGPA > 8.5 and family income less than ₹3 Lakhs.",
+    "category": "merit",
+    "amount": 25000,
+    "application_deadline": "2026-09-15",
+    "description": "Awarded to meritorious students who require financial aid."
+  },
+  {
+    "id": "col_svce_sc_scholarship",
+    "college_id": "col_svce",
+    "scholarship_name": "Post-Matric Scholarship Scheme for SC/ST Students",
+    "eligibility_criteria": "SC/ST candidates with family annual income less than ₹2.5 Lakhs.",
+    "category": "reserved",
+    "amount": 75000,
+    "application_deadline": "2026-10-31",
+    "description": "Covers tuition fees and provides maintenance allowance for eligible reserved students."
+  },
+  {
+    "id": "col_svce_merit_scholarship",
+    "college_id": "col_svce",
+    "scholarship_name": "Institution Merit Cum Means Scholarship",
+    "eligibility_criteria": "Students with CGPA > 8.5 and family income less than ₹3 Lakhs.",
+    "category": "merit",
+    "amount": 25000,
+    "application_deadline": "2026-09-15",
+    "description": "Awarded to meritorious students who require financial aid."
+  },
+  {
+    "id": "col_sairam_sc_scholarship",
+    "college_id": "col_sairam",
+    "scholarship_name": "Post-Matric Scholarship Scheme for SC/ST Students",
+    "eligibility_criteria": "SC/ST candidates with family annual income less than ₹2.5 Lakhs.",
+    "category": "reserved",
+    "amount": 75000,
+    "application_deadline": "2026-10-31",
+    "description": "Covers tuition fees and provides maintenance allowance for eligible reserved students."
+  },
+  {
+    "id": "col_sairam_merit_scholarship",
+    "college_id": "col_sairam",
+    "scholarship_name": "Institution Merit Cum Means Scholarship",
+    "eligibility_criteria": "Students with CGPA > 8.5 and family income less than ₹3 Lakhs.",
+    "category": "merit",
+    "amount": 25000,
+    "application_deadline": "2026-09-15",
+    "description": "Awarded to meritorious students who require financial aid."
+  },
+  {
+    "id": "col_gct_tanjore_sc_scholarship",
+    "college_id": "col_gct_tanjore",
+    "scholarship_name": "Post-Matric Scholarship Scheme for SC/ST Students",
+    "eligibility_criteria": "SC/ST candidates with family annual income less than ₹2.5 Lakhs.",
+    "category": "reserved",
+    "amount": 10000,
+    "application_deadline": "2026-10-31",
+    "description": "Covers tuition fees and provides maintenance allowance for eligible reserved students."
+  },
+  {
+    "id": "col_gct_tanjore_merit_scholarship",
+    "college_id": "col_gct_tanjore",
+    "scholarship_name": "Institution Merit Cum Means Scholarship",
+    "eligibility_criteria": "Students with CGPA > 8.5 and family income less than ₹3 Lakhs.",
+    "category": "merit",
+    "amount": 25000,
+    "application_deadline": "2026-09-15",
+    "description": "Awarded to meritorious students who require financial aid."
+  },
+  {
+    "id": "col_sastra_sc_scholarship",
+    "college_id": "col_sastra",
+    "scholarship_name": "Post-Matric Scholarship Scheme for SC/ST Students",
+    "eligibility_criteria": "SC/ST candidates with family annual income less than ₹2.5 Lakhs.",
+    "category": "reserved",
+    "amount": 75000,
+    "application_deadline": "2026-10-31",
+    "description": "Covers tuition fees and provides maintenance allowance for eligible reserved students."
+  },
+  {
+    "id": "col_sastra_merit_scholarship",
+    "college_id": "col_sastra",
+    "scholarship_name": "Institution Merit Cum Means Scholarship",
+    "eligibility_criteria": "Students with CGPA > 8.5 and family income less than ₹3 Lakhs.",
+    "category": "merit",
+    "amount": 25000,
+    "application_deadline": "2026-09-15",
+    "description": "Awarded to meritorious students who require financial aid."
+  }
+]

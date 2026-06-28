@@ -1,0 +1,4727 @@
+[
+  {
+    "id": "col_ceg_cse_OC",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_cse",
+    "category": "OC",
+    "cutoff_2023": 198.44,
+    "cutoff_2024": 199.03,
+    "cutoff_2025": 199.5
+  },
+  {
+    "id": "col_ceg_cse_BC",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_cse",
+    "category": "BC",
+    "cutoff_2023": 197.88,
+    "cutoff_2024": 197.37,
+    "cutoff_2025": 197
+  },
+  {
+    "id": "col_ceg_cse_BCM",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_cse",
+    "category": "BCM",
+    "cutoff_2023": 195.72,
+    "cutoff_2024": 195.38,
+    "cutoff_2025": 195.5
+  },
+  {
+    "id": "col_ceg_cse_MBC",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_cse",
+    "category": "MBC",
+    "cutoff_2023": 194.72,
+    "cutoff_2024": 194.58,
+    "cutoff_2025": 194.5
+  },
+  {
+    "id": "col_ceg_cse_SC",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_cse",
+    "category": "SC",
+    "cutoff_2023": 185.11,
+    "cutoff_2024": 184.78,
+    "cutoff_2025": 185.5
+  },
+  {
+    "id": "col_ceg_cse_SCA",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_cse",
+    "category": "SCA",
+    "cutoff_2023": 181.37,
+    "cutoff_2024": 181.43,
+    "cutoff_2025": 181.5
+  },
+  {
+    "id": "col_ceg_cse_ST",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_cse",
+    "category": "ST",
+    "cutoff_2023": 177.54,
+    "cutoff_2024": 177.61,
+    "cutoff_2025": 177.5
+  },
+  {
+    "id": "col_ceg_it_OC",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_it",
+    "category": "OC",
+    "cutoff_2023": 196.77,
+    "cutoff_2024": 198.08,
+    "cutoff_2025": 198
+  },
+  {
+    "id": "col_ceg_it_BC",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_it",
+    "category": "BC",
+    "cutoff_2023": 196.66,
+    "cutoff_2024": 195.03,
+    "cutoff_2025": 195.5
+  },
+  {
+    "id": "col_ceg_it_BCM",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_it",
+    "category": "BCM",
+    "cutoff_2023": 192.85,
+    "cutoff_2024": 193.81,
+    "cutoff_2025": 194
+  },
+  {
+    "id": "col_ceg_it_MBC",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_it",
+    "category": "MBC",
+    "cutoff_2023": 193.56,
+    "cutoff_2024": 192.45,
+    "cutoff_2025": 193
+  },
+  {
+    "id": "col_ceg_it_SC",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_it",
+    "category": "SC",
+    "cutoff_2023": 184.17,
+    "cutoff_2024": 184.67,
+    "cutoff_2025": 184
+  },
+  {
+    "id": "col_ceg_it_SCA",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_it",
+    "category": "SCA",
+    "cutoff_2023": 179.04,
+    "cutoff_2024": 179.31,
+    "cutoff_2025": 180
+  },
+  {
+    "id": "col_ceg_it_ST",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_it",
+    "category": "ST",
+    "cutoff_2023": 175.68,
+    "cutoff_2024": 176.64,
+    "cutoff_2025": 176
+  },
+  {
+    "id": "col_ceg_ece_OC",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_ece",
+    "category": "OC",
+    "cutoff_2023": 198.7,
+    "cutoff_2024": 197.4,
+    "cutoff_2025": 197.5
+  },
+  {
+    "id": "col_ceg_ece_BC",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_ece",
+    "category": "BC",
+    "cutoff_2023": 194.97,
+    "cutoff_2024": 194.87,
+    "cutoff_2025": 195
+  },
+  {
+    "id": "col_ceg_ece_BCM",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_ece",
+    "category": "BCM",
+    "cutoff_2023": 192.58,
+    "cutoff_2024": 192.77,
+    "cutoff_2025": 193.5
+  },
+  {
+    "id": "col_ceg_ece_MBC",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_ece",
+    "category": "MBC",
+    "cutoff_2023": 193.47,
+    "cutoff_2024": 192.57,
+    "cutoff_2025": 192.5
+  },
+  {
+    "id": "col_ceg_ece_SC",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_ece",
+    "category": "SC",
+    "cutoff_2023": 182.35,
+    "cutoff_2024": 182.84,
+    "cutoff_2025": 183.5
+  },
+  {
+    "id": "col_ceg_ece_SCA",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_ece",
+    "category": "SCA",
+    "cutoff_2023": 178.86,
+    "cutoff_2024": 179.74,
+    "cutoff_2025": 179.5
+  },
+  {
+    "id": "col_ceg_ece_ST",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_ece",
+    "category": "ST",
+    "cutoff_2023": 175.76,
+    "cutoff_2024": 174.9,
+    "cutoff_2025": 175.5
+  },
+  {
+    "id": "col_ceg_eee_OC",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_eee",
+    "category": "OC",
+    "cutoff_2023": 195.69,
+    "cutoff_2024": 194.7,
+    "cutoff_2025": 195
+  },
+  {
+    "id": "col_ceg_eee_BC",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_eee",
+    "category": "BC",
+    "cutoff_2023": 191.74,
+    "cutoff_2024": 192.65,
+    "cutoff_2025": 192.5
+  },
+  {
+    "id": "col_ceg_eee_BCM",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_eee",
+    "category": "BCM",
+    "cutoff_2023": 192.2,
+    "cutoff_2024": 190.28,
+    "cutoff_2025": 191
+  },
+  {
+    "id": "col_ceg_eee_MBC",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_eee",
+    "category": "MBC",
+    "cutoff_2023": 190.64,
+    "cutoff_2024": 190.06,
+    "cutoff_2025": 190
+  },
+  {
+    "id": "col_ceg_eee_SC",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_eee",
+    "category": "SC",
+    "cutoff_2023": 181.27,
+    "cutoff_2024": 181.53,
+    "cutoff_2025": 181
+  },
+  {
+    "id": "col_ceg_eee_SCA",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_eee",
+    "category": "SCA",
+    "cutoff_2023": 177.12,
+    "cutoff_2024": 176.75,
+    "cutoff_2025": 177
+  },
+  {
+    "id": "col_ceg_eee_ST",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_eee",
+    "category": "ST",
+    "cutoff_2023": 173.33,
+    "cutoff_2024": 173.73,
+    "cutoff_2025": 173
+  },
+  {
+    "id": "col_ceg_mech_OC",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_mech",
+    "category": "OC",
+    "cutoff_2023": 189.35,
+    "cutoff_2024": 188.21,
+    "cutoff_2025": 188.5
+  },
+  {
+    "id": "col_ceg_mech_BC",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_mech",
+    "category": "BC",
+    "cutoff_2023": 185.75,
+    "cutoff_2024": 186.38,
+    "cutoff_2025": 186
+  },
+  {
+    "id": "col_ceg_mech_BCM",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_mech",
+    "category": "BCM",
+    "cutoff_2023": 183.63,
+    "cutoff_2024": 184.8,
+    "cutoff_2025": 184.5
+  },
+  {
+    "id": "col_ceg_mech_MBC",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_mech",
+    "category": "MBC",
+    "cutoff_2023": 183.18,
+    "cutoff_2024": 183.34,
+    "cutoff_2025": 183.5
+  },
+  {
+    "id": "col_ceg_mech_SC",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_mech",
+    "category": "SC",
+    "cutoff_2023": 175.05,
+    "cutoff_2024": 175.08,
+    "cutoff_2025": 174.5
+  },
+  {
+    "id": "col_ceg_mech_SCA",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_mech",
+    "category": "SCA",
+    "cutoff_2023": 169.72,
+    "cutoff_2024": 170.02,
+    "cutoff_2025": 170.5
+  },
+  {
+    "id": "col_ceg_mech_ST",
+    "college_id": "col_ceg",
+    "course_id": "col_ceg_mech",
+    "category": "ST",
+    "cutoff_2023": 167.69,
+    "cutoff_2024": 165.8,
+    "cutoff_2025": 166.5
+  },
+  {
+    "id": "col_mit_cse_OC",
+    "college_id": "col_mit",
+    "course_id": "col_mit_cse",
+    "category": "OC",
+    "cutoff_2023": 198.2,
+    "cutoff_2024": 198.29,
+    "cutoff_2025": 198.5
+  },
+  {
+    "id": "col_mit_cse_BC",
+    "college_id": "col_mit",
+    "course_id": "col_mit_cse",
+    "category": "BC",
+    "cutoff_2023": 197.14,
+    "cutoff_2024": 196.67,
+    "cutoff_2025": 196
+  },
+  {
+    "id": "col_mit_cse_BCM",
+    "college_id": "col_mit",
+    "course_id": "col_mit_cse",
+    "category": "BCM",
+    "cutoff_2023": 195.52,
+    "cutoff_2024": 194.53,
+    "cutoff_2025": 194.5
+  },
+  {
+    "id": "col_mit_cse_MBC",
+    "college_id": "col_mit",
+    "course_id": "col_mit_cse",
+    "category": "MBC",
+    "cutoff_2023": 192.36,
+    "cutoff_2024": 194.2,
+    "cutoff_2025": 193.5
+  },
+  {
+    "id": "col_mit_cse_SC",
+    "college_id": "col_mit",
+    "course_id": "col_mit_cse",
+    "category": "SC",
+    "cutoff_2023": 184.89,
+    "cutoff_2024": 183.92,
+    "cutoff_2025": 184.5
+  },
+  {
+    "id": "col_mit_cse_SCA",
+    "college_id": "col_mit",
+    "course_id": "col_mit_cse",
+    "category": "SCA",
+    "cutoff_2023": 180.39,
+    "cutoff_2024": 180.15,
+    "cutoff_2025": 180.5
+  },
+  {
+    "id": "col_mit_cse_ST",
+    "college_id": "col_mit",
+    "course_id": "col_mit_cse",
+    "category": "ST",
+    "cutoff_2023": 175.59,
+    "cutoff_2024": 175.87,
+    "cutoff_2025": 176.5
+  },
+  {
+    "id": "col_mit_it_OC",
+    "college_id": "col_mit",
+    "course_id": "col_mit_it",
+    "category": "OC",
+    "cutoff_2023": 195.91,
+    "cutoff_2024": 196.27,
+    "cutoff_2025": 197
+  },
+  {
+    "id": "col_mit_it_BC",
+    "college_id": "col_mit",
+    "course_id": "col_mit_it",
+    "category": "BC",
+    "cutoff_2023": 195.44,
+    "cutoff_2024": 193.84,
+    "cutoff_2025": 194.5
+  },
+  {
+    "id": "col_mit_it_BCM",
+    "college_id": "col_mit",
+    "course_id": "col_mit_it",
+    "category": "BCM",
+    "cutoff_2023": 193.94,
+    "cutoff_2024": 192.5,
+    "cutoff_2025": 193
+  },
+  {
+    "id": "col_mit_it_MBC",
+    "college_id": "col_mit",
+    "course_id": "col_mit_it",
+    "category": "MBC",
+    "cutoff_2023": 192.6,
+    "cutoff_2024": 191.37,
+    "cutoff_2025": 192
+  },
+  {
+    "id": "col_mit_it_SC",
+    "college_id": "col_mit",
+    "course_id": "col_mit_it",
+    "category": "SC",
+    "cutoff_2023": 181.75,
+    "cutoff_2024": 183.23,
+    "cutoff_2025": 183
+  },
+  {
+    "id": "col_mit_it_SCA",
+    "college_id": "col_mit",
+    "course_id": "col_mit_it",
+    "category": "SCA",
+    "cutoff_2023": 179.67,
+    "cutoff_2024": 179.61,
+    "cutoff_2025": 179
+  },
+  {
+    "id": "col_mit_it_ST",
+    "college_id": "col_mit",
+    "course_id": "col_mit_it",
+    "category": "ST",
+    "cutoff_2023": 175.31,
+    "cutoff_2024": 175.23,
+    "cutoff_2025": 175
+  },
+  {
+    "id": "col_mit_ece_OC",
+    "college_id": "col_mit",
+    "course_id": "col_mit_ece",
+    "category": "OC",
+    "cutoff_2023": 197.55,
+    "cutoff_2024": 196.73,
+    "cutoff_2025": 196.5
+  },
+  {
+    "id": "col_mit_ece_BC",
+    "college_id": "col_mit",
+    "course_id": "col_mit_ece",
+    "category": "BC",
+    "cutoff_2023": 194.31,
+    "cutoff_2024": 194.06,
+    "cutoff_2025": 194
+  },
+  {
+    "id": "col_mit_ece_BCM",
+    "college_id": "col_mit",
+    "course_id": "col_mit_ece",
+    "category": "BCM",
+    "cutoff_2023": 191.33,
+    "cutoff_2024": 192.2,
+    "cutoff_2025": 192.5
+  },
+  {
+    "id": "col_mit_ece_MBC",
+    "college_id": "col_mit",
+    "course_id": "col_mit_ece",
+    "category": "MBC",
+    "cutoff_2023": 192.55,
+    "cutoff_2024": 192.07,
+    "cutoff_2025": 191.5
+  },
+  {
+    "id": "col_mit_ece_SC",
+    "college_id": "col_mit",
+    "course_id": "col_mit_ece",
+    "category": "SC",
+    "cutoff_2023": 181.66,
+    "cutoff_2024": 182.01,
+    "cutoff_2025": 182.5
+  },
+  {
+    "id": "col_mit_ece_SCA",
+    "college_id": "col_mit",
+    "course_id": "col_mit_ece",
+    "category": "SCA",
+    "cutoff_2023": 177.92,
+    "cutoff_2024": 177.78,
+    "cutoff_2025": 178.5
+  },
+  {
+    "id": "col_mit_ece_ST",
+    "college_id": "col_mit",
+    "course_id": "col_mit_ece",
+    "category": "ST",
+    "cutoff_2023": 175.68,
+    "cutoff_2024": 173.77,
+    "cutoff_2025": 174.5
+  },
+  {
+    "id": "col_mit_eee_OC",
+    "college_id": "col_mit",
+    "course_id": "col_mit_eee",
+    "category": "OC",
+    "cutoff_2023": 194.63,
+    "cutoff_2024": 193.38,
+    "cutoff_2025": 194
+  },
+  {
+    "id": "col_mit_eee_BC",
+    "college_id": "col_mit",
+    "course_id": "col_mit_eee",
+    "category": "BC",
+    "cutoff_2023": 192.7,
+    "cutoff_2024": 192.08,
+    "cutoff_2025": 191.5
+  },
+  {
+    "id": "col_mit_eee_BCM",
+    "college_id": "col_mit",
+    "course_id": "col_mit_eee",
+    "category": "BCM",
+    "cutoff_2023": 190.43,
+    "cutoff_2024": 189.63,
+    "cutoff_2025": 190
+  },
+  {
+    "id": "col_mit_eee_MBC",
+    "college_id": "col_mit",
+    "course_id": "col_mit_eee",
+    "category": "MBC",
+    "cutoff_2023": 188.89,
+    "cutoff_2024": 188.4,
+    "cutoff_2025": 189
+  },
+  {
+    "id": "col_mit_eee_SC",
+    "college_id": "col_mit",
+    "course_id": "col_mit_eee",
+    "category": "SC",
+    "cutoff_2023": 178.76,
+    "cutoff_2024": 180.23,
+    "cutoff_2025": 180
+  },
+  {
+    "id": "col_mit_eee_SCA",
+    "college_id": "col_mit",
+    "course_id": "col_mit_eee",
+    "category": "SCA",
+    "cutoff_2023": 176.56,
+    "cutoff_2024": 175.38,
+    "cutoff_2025": 176
+  },
+  {
+    "id": "col_mit_eee_ST",
+    "college_id": "col_mit",
+    "course_id": "col_mit_eee",
+    "category": "ST",
+    "cutoff_2023": 172.83,
+    "cutoff_2024": 172.72,
+    "cutoff_2025": 172
+  },
+  {
+    "id": "col_mit_mech_OC",
+    "college_id": "col_mit",
+    "course_id": "col_mit_mech",
+    "category": "OC",
+    "cutoff_2023": 187.57,
+    "cutoff_2024": 187.94,
+    "cutoff_2025": 187.5
+  },
+  {
+    "id": "col_mit_mech_BC",
+    "college_id": "col_mit",
+    "course_id": "col_mit_mech",
+    "category": "BC",
+    "cutoff_2023": 185.7,
+    "cutoff_2024": 185.46,
+    "cutoff_2025": 185
+  },
+  {
+    "id": "col_mit_mech_BCM",
+    "college_id": "col_mit",
+    "course_id": "col_mit_mech",
+    "category": "BCM",
+    "cutoff_2023": 183.47,
+    "cutoff_2024": 183.7,
+    "cutoff_2025": 183.5
+  },
+  {
+    "id": "col_mit_mech_MBC",
+    "college_id": "col_mit",
+    "course_id": "col_mit_mech",
+    "category": "MBC",
+    "cutoff_2023": 183.1,
+    "cutoff_2024": 182.54,
+    "cutoff_2025": 182.5
+  },
+  {
+    "id": "col_mit_mech_SC",
+    "college_id": "col_mit",
+    "course_id": "col_mit_mech",
+    "category": "SC",
+    "cutoff_2023": 172.8,
+    "cutoff_2024": 173.63,
+    "cutoff_2025": 173.5
+  },
+  {
+    "id": "col_mit_mech_SCA",
+    "college_id": "col_mit",
+    "course_id": "col_mit_mech",
+    "category": "SCA",
+    "cutoff_2023": 169.26,
+    "cutoff_2024": 169.04,
+    "cutoff_2025": 169.5
+  },
+  {
+    "id": "col_mit_mech_ST",
+    "college_id": "col_mit",
+    "course_id": "col_mit_mech",
+    "category": "ST",
+    "cutoff_2023": 164.54,
+    "cutoff_2024": 164.86,
+    "cutoff_2025": 165.5
+  },
+  {
+    "id": "col_psg_cse_OC",
+    "college_id": "col_psg",
+    "course_id": "col_psg_cse",
+    "category": "OC",
+    "cutoff_2023": 197.66,
+    "cutoff_2024": 198.49,
+    "cutoff_2025": 198.5
+  },
+  {
+    "id": "col_psg_cse_BC",
+    "college_id": "col_psg",
+    "course_id": "col_psg_cse",
+    "category": "BC",
+    "cutoff_2023": 196.24,
+    "cutoff_2024": 195.72,
+    "cutoff_2025": 196
+  },
+  {
+    "id": "col_psg_cse_BCM",
+    "college_id": "col_psg",
+    "course_id": "col_psg_cse",
+    "category": "BCM",
+    "cutoff_2023": 193.36,
+    "cutoff_2024": 193.88,
+    "cutoff_2025": 194.5
+  },
+  {
+    "id": "col_psg_cse_MBC",
+    "college_id": "col_psg",
+    "course_id": "col_psg_cse",
+    "category": "MBC",
+    "cutoff_2023": 194.57,
+    "cutoff_2024": 193.89,
+    "cutoff_2025": 193.5
+  },
+  {
+    "id": "col_psg_cse_SC",
+    "college_id": "col_psg",
+    "course_id": "col_psg_cse",
+    "category": "SC",
+    "cutoff_2023": 185.34,
+    "cutoff_2024": 184.48,
+    "cutoff_2025": 184.5
+  },
+  {
+    "id": "col_psg_cse_SCA",
+    "college_id": "col_psg",
+    "course_id": "col_psg_cse",
+    "category": "SCA",
+    "cutoff_2023": 181.71,
+    "cutoff_2024": 179.88,
+    "cutoff_2025": 180.5
+  },
+  {
+    "id": "col_psg_cse_ST",
+    "college_id": "col_psg",
+    "course_id": "col_psg_cse",
+    "category": "ST",
+    "cutoff_2023": 177.61,
+    "cutoff_2024": 175.84,
+    "cutoff_2025": 176.5
+  },
+  {
+    "id": "col_psg_it_OC",
+    "college_id": "col_psg",
+    "course_id": "col_psg_it",
+    "category": "OC",
+    "cutoff_2023": 195.84,
+    "cutoff_2024": 196.6,
+    "cutoff_2025": 197
+  },
+  {
+    "id": "col_psg_it_BC",
+    "college_id": "col_psg",
+    "course_id": "col_psg_it",
+    "category": "BC",
+    "cutoff_2023": 194.84,
+    "cutoff_2024": 195.12,
+    "cutoff_2025": 194.5
+  },
+  {
+    "id": "col_psg_it_BCM",
+    "college_id": "col_psg",
+    "course_id": "col_psg_it",
+    "category": "BCM",
+    "cutoff_2023": 192.12,
+    "cutoff_2024": 192.96,
+    "cutoff_2025": 193
+  },
+  {
+    "id": "col_psg_it_MBC",
+    "college_id": "col_psg",
+    "course_id": "col_psg_it",
+    "category": "MBC",
+    "cutoff_2023": 193.06,
+    "cutoff_2024": 191.5,
+    "cutoff_2025": 192
+  },
+  {
+    "id": "col_psg_it_SC",
+    "college_id": "col_psg",
+    "course_id": "col_psg_it",
+    "category": "SC",
+    "cutoff_2023": 183.95,
+    "cutoff_2024": 183.67,
+    "cutoff_2025": 183
+  },
+  {
+    "id": "col_psg_it_SCA",
+    "college_id": "col_psg",
+    "course_id": "col_psg_it",
+    "category": "SCA",
+    "cutoff_2023": 178.06,
+    "cutoff_2024": 178.91,
+    "cutoff_2025": 179
+  },
+  {
+    "id": "col_psg_it_ST",
+    "college_id": "col_psg",
+    "course_id": "col_psg_it",
+    "category": "ST",
+    "cutoff_2023": 174.3,
+    "cutoff_2024": 175.06,
+    "cutoff_2025": 175
+  },
+  {
+    "id": "col_psg_ece_OC",
+    "college_id": "col_psg",
+    "course_id": "col_psg_ece",
+    "category": "OC",
+    "cutoff_2023": 196.22,
+    "cutoff_2024": 197.01,
+    "cutoff_2025": 196.5
+  },
+  {
+    "id": "col_psg_ece_BC",
+    "college_id": "col_psg",
+    "course_id": "col_psg_ece",
+    "category": "BC",
+    "cutoff_2023": 194.71,
+    "cutoff_2024": 193.44,
+    "cutoff_2025": 194
+  },
+  {
+    "id": "col_psg_ece_BCM",
+    "college_id": "col_psg",
+    "course_id": "col_psg_ece",
+    "category": "BCM",
+    "cutoff_2023": 192.34,
+    "cutoff_2024": 191.93,
+    "cutoff_2025": 192.5
+  },
+  {
+    "id": "col_psg_ece_MBC",
+    "college_id": "col_psg",
+    "course_id": "col_psg_ece",
+    "category": "MBC",
+    "cutoff_2023": 191.28,
+    "cutoff_2024": 191.55,
+    "cutoff_2025": 191.5
+  },
+  {
+    "id": "col_psg_ece_SC",
+    "college_id": "col_psg",
+    "course_id": "col_psg_ece",
+    "category": "SC",
+    "cutoff_2023": 182.5,
+    "cutoff_2024": 182.51,
+    "cutoff_2025": 182.5
+  },
+  {
+    "id": "col_psg_ece_SCA",
+    "college_id": "col_psg",
+    "course_id": "col_psg_ece",
+    "category": "SCA",
+    "cutoff_2023": 177.68,
+    "cutoff_2024": 178.95,
+    "cutoff_2025": 178.5
+  },
+  {
+    "id": "col_psg_ece_ST",
+    "college_id": "col_psg",
+    "course_id": "col_psg_ece",
+    "category": "ST",
+    "cutoff_2023": 175.22,
+    "cutoff_2024": 174.66,
+    "cutoff_2025": 174.5
+  },
+  {
+    "id": "col_psg_eee_OC",
+    "college_id": "col_psg",
+    "course_id": "col_psg_eee",
+    "category": "OC",
+    "cutoff_2023": 193.17,
+    "cutoff_2024": 194.08,
+    "cutoff_2025": 194
+  },
+  {
+    "id": "col_psg_eee_BC",
+    "college_id": "col_psg",
+    "course_id": "col_psg_eee",
+    "category": "BC",
+    "cutoff_2023": 190.56,
+    "cutoff_2024": 192.03,
+    "cutoff_2025": 191.5
+  },
+  {
+    "id": "col_psg_eee_BCM",
+    "college_id": "col_psg",
+    "course_id": "col_psg_eee",
+    "category": "BCM",
+    "cutoff_2023": 189.77,
+    "cutoff_2024": 190.47,
+    "cutoff_2025": 190
+  },
+  {
+    "id": "col_psg_eee_MBC",
+    "college_id": "col_psg",
+    "course_id": "col_psg_eee",
+    "category": "MBC",
+    "cutoff_2023": 189.35,
+    "cutoff_2024": 188.32,
+    "cutoff_2025": 189
+  },
+  {
+    "id": "col_psg_eee_SC",
+    "college_id": "col_psg",
+    "course_id": "col_psg_eee",
+    "category": "SC",
+    "cutoff_2023": 180.22,
+    "cutoff_2024": 180.37,
+    "cutoff_2025": 180
+  },
+  {
+    "id": "col_psg_eee_SCA",
+    "college_id": "col_psg",
+    "course_id": "col_psg_eee",
+    "category": "SCA",
+    "cutoff_2023": 175.31,
+    "cutoff_2024": 175.9,
+    "cutoff_2025": 176
+  },
+  {
+    "id": "col_psg_eee_ST",
+    "college_id": "col_psg",
+    "course_id": "col_psg_eee",
+    "category": "ST",
+    "cutoff_2023": 171.12,
+    "cutoff_2024": 172.62,
+    "cutoff_2025": 172
+  },
+  {
+    "id": "col_psg_mech_OC",
+    "college_id": "col_psg",
+    "course_id": "col_psg_mech",
+    "category": "OC",
+    "cutoff_2023": 187.08,
+    "cutoff_2024": 187.71,
+    "cutoff_2025": 187.5
+  },
+  {
+    "id": "col_psg_mech_BC",
+    "college_id": "col_psg",
+    "course_id": "col_psg_mech",
+    "category": "BC",
+    "cutoff_2023": 183.86,
+    "cutoff_2024": 184.71,
+    "cutoff_2025": 185
+  },
+  {
+    "id": "col_psg_mech_BCM",
+    "college_id": "col_psg",
+    "course_id": "col_psg_mech",
+    "category": "BCM",
+    "cutoff_2023": 183.73,
+    "cutoff_2024": 183.73,
+    "cutoff_2025": 183.5
+  },
+  {
+    "id": "col_psg_mech_MBC",
+    "college_id": "col_psg",
+    "course_id": "col_psg_mech",
+    "category": "MBC",
+    "cutoff_2023": 181.56,
+    "cutoff_2024": 182.93,
+    "cutoff_2025": 182.5
+  },
+  {
+    "id": "col_psg_mech_SC",
+    "college_id": "col_psg",
+    "course_id": "col_psg_mech",
+    "category": "SC",
+    "cutoff_2023": 174.02,
+    "cutoff_2024": 173.54,
+    "cutoff_2025": 173.5
+  },
+  {
+    "id": "col_psg_mech_SCA",
+    "college_id": "col_psg",
+    "course_id": "col_psg_mech",
+    "category": "SCA",
+    "cutoff_2023": 170.67,
+    "cutoff_2024": 169.05,
+    "cutoff_2025": 169.5
+  },
+  {
+    "id": "col_psg_mech_ST",
+    "college_id": "col_psg",
+    "course_id": "col_psg_mech",
+    "category": "ST",
+    "cutoff_2023": 164.7,
+    "cutoff_2024": 164.83,
+    "cutoff_2025": 165.5
+  },
+  {
+    "id": "col_ssn_cse_OC",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_cse",
+    "category": "OC",
+    "cutoff_2023": 198.73,
+    "cutoff_2024": 197.91,
+    "cutoff_2025": 198
+  },
+  {
+    "id": "col_ssn_cse_BC",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_cse",
+    "category": "BC",
+    "cutoff_2023": 196.47,
+    "cutoff_2024": 194.8,
+    "cutoff_2025": 195.5
+  },
+  {
+    "id": "col_ssn_cse_BCM",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_cse",
+    "category": "BCM",
+    "cutoff_2023": 194.04,
+    "cutoff_2024": 193.3,
+    "cutoff_2025": 194
+  },
+  {
+    "id": "col_ssn_cse_MBC",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_cse",
+    "category": "MBC",
+    "cutoff_2023": 192.73,
+    "cutoff_2024": 193.24,
+    "cutoff_2025": 193
+  },
+  {
+    "id": "col_ssn_cse_SC",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_cse",
+    "category": "SC",
+    "cutoff_2023": 183.89,
+    "cutoff_2024": 183.51,
+    "cutoff_2025": 184
+  },
+  {
+    "id": "col_ssn_cse_SCA",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_cse",
+    "category": "SCA",
+    "cutoff_2023": 181.21,
+    "cutoff_2024": 180.66,
+    "cutoff_2025": 180
+  },
+  {
+    "id": "col_ssn_cse_ST",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_cse",
+    "category": "ST",
+    "cutoff_2023": 177,
+    "cutoff_2024": 176.08,
+    "cutoff_2025": 176
+  },
+  {
+    "id": "col_ssn_it_OC",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_it",
+    "category": "OC",
+    "cutoff_2023": 196.58,
+    "cutoff_2024": 196.16,
+    "cutoff_2025": 196.5
+  },
+  {
+    "id": "col_ssn_it_BC",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_it",
+    "category": "BC",
+    "cutoff_2023": 193.15,
+    "cutoff_2024": 194.36,
+    "cutoff_2025": 194
+  },
+  {
+    "id": "col_ssn_it_BCM",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_it",
+    "category": "BCM",
+    "cutoff_2023": 193.62,
+    "cutoff_2024": 192.61,
+    "cutoff_2025": 192.5
+  },
+  {
+    "id": "col_ssn_it_MBC",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_it",
+    "category": "MBC",
+    "cutoff_2023": 190.32,
+    "cutoff_2024": 190.84,
+    "cutoff_2025": 191.5
+  },
+  {
+    "id": "col_ssn_it_SC",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_it",
+    "category": "SC",
+    "cutoff_2023": 182.77,
+    "cutoff_2024": 181.95,
+    "cutoff_2025": 182.5
+  },
+  {
+    "id": "col_ssn_it_SCA",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_it",
+    "category": "SCA",
+    "cutoff_2023": 178.95,
+    "cutoff_2024": 178.59,
+    "cutoff_2025": 178.5
+  },
+  {
+    "id": "col_ssn_it_ST",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_it",
+    "category": "ST",
+    "cutoff_2023": 175.4,
+    "cutoff_2024": 175.19,
+    "cutoff_2025": 174.5
+  },
+  {
+    "id": "col_ssn_ece_OC",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_ece",
+    "category": "OC",
+    "cutoff_2023": 195.46,
+    "cutoff_2024": 195.46,
+    "cutoff_2025": 196
+  },
+  {
+    "id": "col_ssn_ece_BC",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_ece",
+    "category": "BC",
+    "cutoff_2023": 193.58,
+    "cutoff_2024": 193.72,
+    "cutoff_2025": 193.5
+  },
+  {
+    "id": "col_ssn_ece_BCM",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_ece",
+    "category": "BCM",
+    "cutoff_2023": 192.26,
+    "cutoff_2024": 192.42,
+    "cutoff_2025": 192
+  },
+  {
+    "id": "col_ssn_ece_MBC",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_ece",
+    "category": "MBC",
+    "cutoff_2023": 189.98,
+    "cutoff_2024": 190.6,
+    "cutoff_2025": 191
+  },
+  {
+    "id": "col_ssn_ece_SC",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_ece",
+    "category": "SC",
+    "cutoff_2023": 181.89,
+    "cutoff_2024": 182.64,
+    "cutoff_2025": 182
+  },
+  {
+    "id": "col_ssn_ece_SCA",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_ece",
+    "category": "SCA",
+    "cutoff_2023": 179.15,
+    "cutoff_2024": 178.24,
+    "cutoff_2025": 178
+  },
+  {
+    "id": "col_ssn_ece_ST",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_ece",
+    "category": "ST",
+    "cutoff_2023": 173.31,
+    "cutoff_2024": 174.6,
+    "cutoff_2025": 174
+  },
+  {
+    "id": "col_ssn_eee_OC",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_eee",
+    "category": "OC",
+    "cutoff_2023": 194.48,
+    "cutoff_2024": 194.16,
+    "cutoff_2025": 193.5
+  },
+  {
+    "id": "col_ssn_eee_BC",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_eee",
+    "category": "BC",
+    "cutoff_2023": 191.44,
+    "cutoff_2024": 190.44,
+    "cutoff_2025": 191
+  },
+  {
+    "id": "col_ssn_eee_BCM",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_eee",
+    "category": "BCM",
+    "cutoff_2023": 189.01,
+    "cutoff_2024": 189.49,
+    "cutoff_2025": 189.5
+  },
+  {
+    "id": "col_ssn_eee_MBC",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_eee",
+    "category": "MBC",
+    "cutoff_2023": 188.01,
+    "cutoff_2024": 188.72,
+    "cutoff_2025": 188.5
+  },
+  {
+    "id": "col_ssn_eee_SC",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_eee",
+    "category": "SC",
+    "cutoff_2023": 180.66,
+    "cutoff_2024": 178.9,
+    "cutoff_2025": 179.5
+  },
+  {
+    "id": "col_ssn_eee_SCA",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_eee",
+    "category": "SCA",
+    "cutoff_2023": 175.18,
+    "cutoff_2024": 176.23,
+    "cutoff_2025": 175.5
+  },
+  {
+    "id": "col_ssn_eee_ST",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_eee",
+    "category": "ST",
+    "cutoff_2023": 172.36,
+    "cutoff_2024": 171.63,
+    "cutoff_2025": 171.5
+  },
+  {
+    "id": "col_ssn_mech_OC",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_mech",
+    "category": "OC",
+    "cutoff_2023": 187.98,
+    "cutoff_2024": 186.46,
+    "cutoff_2025": 187
+  },
+  {
+    "id": "col_ssn_mech_BC",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_mech",
+    "category": "BC",
+    "cutoff_2023": 184.44,
+    "cutoff_2024": 184.11,
+    "cutoff_2025": 184.5
+  },
+  {
+    "id": "col_ssn_mech_BCM",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_mech",
+    "category": "BCM",
+    "cutoff_2023": 183.84,
+    "cutoff_2024": 183.28,
+    "cutoff_2025": 183
+  },
+  {
+    "id": "col_ssn_mech_MBC",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_mech",
+    "category": "MBC",
+    "cutoff_2023": 181.47,
+    "cutoff_2024": 181.72,
+    "cutoff_2025": 182
+  },
+  {
+    "id": "col_ssn_mech_SC",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_mech",
+    "category": "SC",
+    "cutoff_2023": 173.29,
+    "cutoff_2024": 173.4,
+    "cutoff_2025": 173
+  },
+  {
+    "id": "col_ssn_mech_SCA",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_mech",
+    "category": "SCA",
+    "cutoff_2023": 170.04,
+    "cutoff_2024": 168.56,
+    "cutoff_2025": 169
+  },
+  {
+    "id": "col_ssn_mech_ST",
+    "college_id": "col_ssn",
+    "course_id": "col_ssn_mech",
+    "category": "ST",
+    "cutoff_2023": 165.87,
+    "cutoff_2024": 164.55,
+    "cutoff_2025": 165
+  },
+  {
+    "id": "col_tce_cse_OC",
+    "college_id": "col_tce",
+    "course_id": "col_tce_cse",
+    "category": "OC",
+    "cutoff_2023": 199.14,
+    "cutoff_2024": 197.45,
+    "cutoff_2025": 198
+  },
+  {
+    "id": "col_tce_cse_BC",
+    "college_id": "col_tce",
+    "course_id": "col_tce_cse",
+    "category": "BC",
+    "cutoff_2023": 195.87,
+    "cutoff_2024": 195.71,
+    "cutoff_2025": 195.5
+  },
+  {
+    "id": "col_tce_cse_BCM",
+    "college_id": "col_tce",
+    "course_id": "col_tce_cse",
+    "category": "BCM",
+    "cutoff_2023": 194.3,
+    "cutoff_2024": 194.53,
+    "cutoff_2025": 194
+  },
+  {
+    "id": "col_tce_cse_MBC",
+    "college_id": "col_tce",
+    "course_id": "col_tce_cse",
+    "category": "MBC",
+    "cutoff_2023": 193.69,
+    "cutoff_2024": 193.57,
+    "cutoff_2025": 193
+  },
+  {
+    "id": "col_tce_cse_SC",
+    "college_id": "col_tce",
+    "course_id": "col_tce_cse",
+    "category": "SC",
+    "cutoff_2023": 184.54,
+    "cutoff_2024": 183.34,
+    "cutoff_2025": 184
+  },
+  {
+    "id": "col_tce_cse_SCA",
+    "college_id": "col_tce",
+    "course_id": "col_tce_cse",
+    "category": "SCA",
+    "cutoff_2023": 178.83,
+    "cutoff_2024": 180.15,
+    "cutoff_2025": 180
+  },
+  {
+    "id": "col_tce_cse_ST",
+    "college_id": "col_tce",
+    "course_id": "col_tce_cse",
+    "category": "ST",
+    "cutoff_2023": 176.75,
+    "cutoff_2024": 175.92,
+    "cutoff_2025": 176
+  },
+  {
+    "id": "col_tce_it_OC",
+    "college_id": "col_tce",
+    "course_id": "col_tce_it",
+    "category": "OC",
+    "cutoff_2023": 195.86,
+    "cutoff_2024": 196.41,
+    "cutoff_2025": 196.5
+  },
+  {
+    "id": "col_tce_it_BC",
+    "college_id": "col_tce",
+    "course_id": "col_tce_it",
+    "category": "BC",
+    "cutoff_2023": 193.56,
+    "cutoff_2024": 194.38,
+    "cutoff_2025": 194
+  },
+  {
+    "id": "col_tce_it_BCM",
+    "college_id": "col_tce",
+    "course_id": "col_tce_it",
+    "category": "BCM",
+    "cutoff_2023": 193.65,
+    "cutoff_2024": 192.85,
+    "cutoff_2025": 192.5
+  },
+  {
+    "id": "col_tce_it_MBC",
+    "college_id": "col_tce",
+    "course_id": "col_tce_it",
+    "category": "MBC",
+    "cutoff_2023": 191.02,
+    "cutoff_2024": 191.55,
+    "cutoff_2025": 191.5
+  },
+  {
+    "id": "col_tce_it_SC",
+    "college_id": "col_tce",
+    "course_id": "col_tce_it",
+    "category": "SC",
+    "cutoff_2023": 183.34,
+    "cutoff_2024": 183.15,
+    "cutoff_2025": 182.5
+  },
+  {
+    "id": "col_tce_it_SCA",
+    "college_id": "col_tce",
+    "course_id": "col_tce_it",
+    "category": "SCA",
+    "cutoff_2023": 179.6,
+    "cutoff_2024": 178.84,
+    "cutoff_2025": 178.5
+  },
+  {
+    "id": "col_tce_it_ST",
+    "college_id": "col_tce",
+    "course_id": "col_tce_it",
+    "category": "ST",
+    "cutoff_2023": 175.74,
+    "cutoff_2024": 174.11,
+    "cutoff_2025": 174.5
+  },
+  {
+    "id": "col_tce_ece_OC",
+    "college_id": "col_tce",
+    "course_id": "col_tce_ece",
+    "category": "OC",
+    "cutoff_2023": 195.51,
+    "cutoff_2024": 196.56,
+    "cutoff_2025": 196
+  },
+  {
+    "id": "col_tce_ece_BC",
+    "college_id": "col_tce",
+    "course_id": "col_tce_ece",
+    "category": "BC",
+    "cutoff_2023": 192.94,
+    "cutoff_2024": 192.81,
+    "cutoff_2025": 193.5
+  },
+  {
+    "id": "col_tce_ece_BCM",
+    "college_id": "col_tce",
+    "course_id": "col_tce_ece",
+    "category": "BCM",
+    "cutoff_2023": 192.69,
+    "cutoff_2024": 191.28,
+    "cutoff_2025": 192
+  },
+  {
+    "id": "col_tce_ece_MBC",
+    "college_id": "col_tce",
+    "course_id": "col_tce_ece",
+    "category": "MBC",
+    "cutoff_2023": 190.45,
+    "cutoff_2024": 191.45,
+    "cutoff_2025": 191
+  },
+  {
+    "id": "col_tce_ece_SC",
+    "college_id": "col_tce",
+    "course_id": "col_tce_ece",
+    "category": "SC",
+    "cutoff_2023": 183,
+    "cutoff_2024": 181.5,
+    "cutoff_2025": 182
+  },
+  {
+    "id": "col_tce_ece_SCA",
+    "college_id": "col_tce",
+    "course_id": "col_tce_ece",
+    "category": "SCA",
+    "cutoff_2023": 177.24,
+    "cutoff_2024": 178.6,
+    "cutoff_2025": 178
+  },
+  {
+    "id": "col_tce_ece_ST",
+    "college_id": "col_tce",
+    "course_id": "col_tce_ece",
+    "category": "ST",
+    "cutoff_2023": 173.72,
+    "cutoff_2024": 174.52,
+    "cutoff_2025": 174
+  },
+  {
+    "id": "col_tce_eee_OC",
+    "college_id": "col_tce",
+    "course_id": "col_tce_eee",
+    "category": "OC",
+    "cutoff_2023": 193.71,
+    "cutoff_2024": 193.93,
+    "cutoff_2025": 193.5
+  },
+  {
+    "id": "col_tce_eee_BC",
+    "college_id": "col_tce",
+    "course_id": "col_tce_eee",
+    "category": "BC",
+    "cutoff_2023": 191.79,
+    "cutoff_2024": 190.29,
+    "cutoff_2025": 191
+  },
+  {
+    "id": "col_tce_eee_BCM",
+    "college_id": "col_tce",
+    "course_id": "col_tce_eee",
+    "category": "BCM",
+    "cutoff_2023": 190.3,
+    "cutoff_2024": 190.15,
+    "cutoff_2025": 189.5
+  },
+  {
+    "id": "col_tce_eee_MBC",
+    "college_id": "col_tce",
+    "course_id": "col_tce_eee",
+    "category": "MBC",
+    "cutoff_2023": 188.6,
+    "cutoff_2024": 189.01,
+    "cutoff_2025": 188.5
+  },
+  {
+    "id": "col_tce_eee_SC",
+    "college_id": "col_tce",
+    "course_id": "col_tce_eee",
+    "category": "SC",
+    "cutoff_2023": 179.38,
+    "cutoff_2024": 179.25,
+    "cutoff_2025": 179.5
+  },
+  {
+    "id": "col_tce_eee_SCA",
+    "college_id": "col_tce",
+    "course_id": "col_tce_eee",
+    "category": "SCA",
+    "cutoff_2023": 175.13,
+    "cutoff_2024": 176.14,
+    "cutoff_2025": 175.5
+  },
+  {
+    "id": "col_tce_eee_ST",
+    "college_id": "col_tce",
+    "course_id": "col_tce_eee",
+    "category": "ST",
+    "cutoff_2023": 170.88,
+    "cutoff_2024": 172.09,
+    "cutoff_2025": 171.5
+  },
+  {
+    "id": "col_tce_mech_OC",
+    "college_id": "col_tce",
+    "course_id": "col_tce_mech",
+    "category": "OC",
+    "cutoff_2023": 185.89,
+    "cutoff_2024": 187.16,
+    "cutoff_2025": 187
+  },
+  {
+    "id": "col_tce_mech_BC",
+    "college_id": "col_tce",
+    "course_id": "col_tce_mech",
+    "category": "BC",
+    "cutoff_2023": 184.16,
+    "cutoff_2024": 184.12,
+    "cutoff_2025": 184.5
+  },
+  {
+    "id": "col_tce_mech_BCM",
+    "college_id": "col_tce",
+    "course_id": "col_tce_mech",
+    "category": "BCM",
+    "cutoff_2023": 183.66,
+    "cutoff_2024": 182.56,
+    "cutoff_2025": 183
+  },
+  {
+    "id": "col_tce_mech_MBC",
+    "college_id": "col_tce",
+    "course_id": "col_tce_mech",
+    "category": "MBC",
+    "cutoff_2023": 182.18,
+    "cutoff_2024": 182.16,
+    "cutoff_2025": 182
+  },
+  {
+    "id": "col_tce_mech_SC",
+    "college_id": "col_tce",
+    "course_id": "col_tce_mech",
+    "category": "SC",
+    "cutoff_2023": 173.89,
+    "cutoff_2024": 172.9,
+    "cutoff_2025": 173
+  },
+  {
+    "id": "col_tce_mech_SCA",
+    "college_id": "col_tce",
+    "course_id": "col_tce_mech",
+    "category": "SCA",
+    "cutoff_2023": 168.73,
+    "cutoff_2024": 169.59,
+    "cutoff_2025": 169
+  },
+  {
+    "id": "col_tce_mech_ST",
+    "college_id": "col_tce",
+    "course_id": "col_tce_mech",
+    "category": "ST",
+    "cutoff_2023": 164.68,
+    "cutoff_2024": 165.3,
+    "cutoff_2025": 165
+  },
+  {
+    "id": "col_cit_cbe_cse_OC",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_cse",
+    "category": "OC",
+    "cutoff_2023": 195.61,
+    "cutoff_2024": 196.66,
+    "cutoff_2025": 196.5
+  },
+  {
+    "id": "col_cit_cbe_cse_BC",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_cse",
+    "category": "BC",
+    "cutoff_2023": 193.82,
+    "cutoff_2024": 193.94,
+    "cutoff_2025": 194
+  },
+  {
+    "id": "col_cit_cbe_cse_BCM",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_cse",
+    "category": "BCM",
+    "cutoff_2023": 192.07,
+    "cutoff_2024": 192.15,
+    "cutoff_2025": 192.5
+  },
+  {
+    "id": "col_cit_cbe_cse_MBC",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_cse",
+    "category": "MBC",
+    "cutoff_2023": 192.16,
+    "cutoff_2024": 191.16,
+    "cutoff_2025": 191.5
+  },
+  {
+    "id": "col_cit_cbe_cse_SC",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_cse",
+    "category": "SC",
+    "cutoff_2023": 181.87,
+    "cutoff_2024": 182.68,
+    "cutoff_2025": 182.5
+  },
+  {
+    "id": "col_cit_cbe_cse_SCA",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_cse",
+    "category": "SCA",
+    "cutoff_2023": 178.76,
+    "cutoff_2024": 178.96,
+    "cutoff_2025": 178.5
+  },
+  {
+    "id": "col_cit_cbe_cse_ST",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_cse",
+    "category": "ST",
+    "cutoff_2023": 173.99,
+    "cutoff_2024": 174.66,
+    "cutoff_2025": 174.5
+  },
+  {
+    "id": "col_cit_cbe_it_OC",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_it",
+    "category": "OC",
+    "cutoff_2023": 195.9,
+    "cutoff_2024": 194.31,
+    "cutoff_2025": 195
+  },
+  {
+    "id": "col_cit_cbe_it_BC",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_it",
+    "category": "BC",
+    "cutoff_2023": 192.11,
+    "cutoff_2024": 192.92,
+    "cutoff_2025": 192.5
+  },
+  {
+    "id": "col_cit_cbe_it_BCM",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_it",
+    "category": "BCM",
+    "cutoff_2023": 190.16,
+    "cutoff_2024": 191.32,
+    "cutoff_2025": 191
+  },
+  {
+    "id": "col_cit_cbe_it_MBC",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_it",
+    "category": "MBC",
+    "cutoff_2023": 189.05,
+    "cutoff_2024": 189.43,
+    "cutoff_2025": 190
+  },
+  {
+    "id": "col_cit_cbe_it_SC",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_it",
+    "category": "SC",
+    "cutoff_2023": 180.17,
+    "cutoff_2024": 181.38,
+    "cutoff_2025": 181
+  },
+  {
+    "id": "col_cit_cbe_it_SCA",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_it",
+    "category": "SCA",
+    "cutoff_2023": 177.64,
+    "cutoff_2024": 176.94,
+    "cutoff_2025": 177
+  },
+  {
+    "id": "col_cit_cbe_it_ST",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_it",
+    "category": "ST",
+    "cutoff_2023": 174.16,
+    "cutoff_2024": 173.63,
+    "cutoff_2025": 173
+  },
+  {
+    "id": "col_cit_cbe_ece_OC",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_ece",
+    "category": "OC",
+    "cutoff_2023": 194.96,
+    "cutoff_2024": 195.22,
+    "cutoff_2025": 194.5
+  },
+  {
+    "id": "col_cit_cbe_ece_BC",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_ece",
+    "category": "BC",
+    "cutoff_2023": 191.66,
+    "cutoff_2024": 191.87,
+    "cutoff_2025": 192
+  },
+  {
+    "id": "col_cit_cbe_ece_BCM",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_ece",
+    "category": "BCM",
+    "cutoff_2023": 189.64,
+    "cutoff_2024": 191.21,
+    "cutoff_2025": 190.5
+  },
+  {
+    "id": "col_cit_cbe_ece_MBC",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_ece",
+    "category": "MBC",
+    "cutoff_2023": 190.24,
+    "cutoff_2024": 189.65,
+    "cutoff_2025": 189.5
+  },
+  {
+    "id": "col_cit_cbe_ece_SC",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_ece",
+    "category": "SC",
+    "cutoff_2023": 180.41,
+    "cutoff_2024": 180.78,
+    "cutoff_2025": 180.5
+  },
+  {
+    "id": "col_cit_cbe_ece_SCA",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_ece",
+    "category": "SCA",
+    "cutoff_2023": 175.87,
+    "cutoff_2024": 176.81,
+    "cutoff_2025": 176.5
+  },
+  {
+    "id": "col_cit_cbe_ece_ST",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_ece",
+    "category": "ST",
+    "cutoff_2023": 172.02,
+    "cutoff_2024": 172.74,
+    "cutoff_2025": 172.5
+  },
+  {
+    "id": "col_cit_cbe_eee_OC",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_eee",
+    "category": "OC",
+    "cutoff_2023": 192.6,
+    "cutoff_2024": 191.37,
+    "cutoff_2025": 192
+  },
+  {
+    "id": "col_cit_cbe_eee_BC",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_eee",
+    "category": "BC",
+    "cutoff_2023": 190.66,
+    "cutoff_2024": 189.3,
+    "cutoff_2025": 189.5
+  },
+  {
+    "id": "col_cit_cbe_eee_BCM",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_eee",
+    "category": "BCM",
+    "cutoff_2023": 188.18,
+    "cutoff_2024": 187.74,
+    "cutoff_2025": 188
+  },
+  {
+    "id": "col_cit_cbe_eee_MBC",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_eee",
+    "category": "MBC",
+    "cutoff_2023": 186.41,
+    "cutoff_2024": 186.38,
+    "cutoff_2025": 187
+  },
+  {
+    "id": "col_cit_cbe_eee_SC",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_eee",
+    "category": "SC",
+    "cutoff_2023": 177.16,
+    "cutoff_2024": 177.27,
+    "cutoff_2025": 178
+  },
+  {
+    "id": "col_cit_cbe_eee_SCA",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_eee",
+    "category": "SCA",
+    "cutoff_2023": 174.93,
+    "cutoff_2024": 174.5,
+    "cutoff_2025": 174
+  },
+  {
+    "id": "col_cit_cbe_eee_ST",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_eee",
+    "category": "ST",
+    "cutoff_2023": 171,
+    "cutoff_2024": 169.79,
+    "cutoff_2025": 170
+  },
+  {
+    "id": "col_cit_cbe_mech_OC",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_mech",
+    "category": "OC",
+    "cutoff_2023": 186.39,
+    "cutoff_2024": 186.09,
+    "cutoff_2025": 185.5
+  },
+  {
+    "id": "col_cit_cbe_mech_BC",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_mech",
+    "category": "BC",
+    "cutoff_2023": 182.67,
+    "cutoff_2024": 182.63,
+    "cutoff_2025": 183
+  },
+  {
+    "id": "col_cit_cbe_mech_BCM",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_mech",
+    "category": "BCM",
+    "cutoff_2023": 181.38,
+    "cutoff_2024": 181.48,
+    "cutoff_2025": 181.5
+  },
+  {
+    "id": "col_cit_cbe_mech_MBC",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_mech",
+    "category": "MBC",
+    "cutoff_2023": 180.91,
+    "cutoff_2024": 179.98,
+    "cutoff_2025": 180.5
+  },
+  {
+    "id": "col_cit_cbe_mech_SC",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_mech",
+    "category": "SC",
+    "cutoff_2023": 172.12,
+    "cutoff_2024": 171.17,
+    "cutoff_2025": 171.5
+  },
+  {
+    "id": "col_cit_cbe_mech_SCA",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_mech",
+    "category": "SCA",
+    "cutoff_2023": 168.52,
+    "cutoff_2024": 167.25,
+    "cutoff_2025": 167.5
+  },
+  {
+    "id": "col_cit_cbe_mech_ST",
+    "college_id": "col_cit_cbe",
+    "course_id": "col_cit_cbe_mech",
+    "category": "ST",
+    "cutoff_2023": 163.12,
+    "cutoff_2024": 162.89,
+    "cutoff_2025": 163.5
+  },
+  {
+    "id": "col_gct_cbe_cse_OC",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_cse",
+    "category": "OC",
+    "cutoff_2023": 195.14,
+    "cutoff_2024": 195.72,
+    "cutoff_2025": 195.5
+  },
+  {
+    "id": "col_gct_cbe_cse_BC",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_cse",
+    "category": "BC",
+    "cutoff_2023": 193.93,
+    "cutoff_2024": 192.35,
+    "cutoff_2025": 193
+  },
+  {
+    "id": "col_gct_cbe_cse_BCM",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_cse",
+    "category": "BCM",
+    "cutoff_2023": 191.54,
+    "cutoff_2024": 192.1,
+    "cutoff_2025": 191.5
+  },
+  {
+    "id": "col_gct_cbe_cse_MBC",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_cse",
+    "category": "MBC",
+    "cutoff_2023": 191.31,
+    "cutoff_2024": 191.21,
+    "cutoff_2025": 190.5
+  },
+  {
+    "id": "col_gct_cbe_cse_SC",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_cse",
+    "category": "SC",
+    "cutoff_2023": 181.3,
+    "cutoff_2024": 181.9,
+    "cutoff_2025": 181.5
+  },
+  {
+    "id": "col_gct_cbe_cse_SCA",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_cse",
+    "category": "SCA",
+    "cutoff_2023": 177.65,
+    "cutoff_2024": 177.56,
+    "cutoff_2025": 177.5
+  },
+  {
+    "id": "col_gct_cbe_cse_ST",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_cse",
+    "category": "ST",
+    "cutoff_2023": 173.31,
+    "cutoff_2024": 173.33,
+    "cutoff_2025": 173.5
+  },
+  {
+    "id": "col_gct_cbe_it_OC",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_it",
+    "category": "OC",
+    "cutoff_2023": 194.9,
+    "cutoff_2024": 194.25,
+    "cutoff_2025": 194
+  },
+  {
+    "id": "col_gct_cbe_it_BC",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_it",
+    "category": "BC",
+    "cutoff_2023": 191.26,
+    "cutoff_2024": 191.18,
+    "cutoff_2025": 191.5
+  },
+  {
+    "id": "col_gct_cbe_it_BCM",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_it",
+    "category": "BCM",
+    "cutoff_2023": 189.04,
+    "cutoff_2024": 189.62,
+    "cutoff_2025": 190
+  },
+  {
+    "id": "col_gct_cbe_it_MBC",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_it",
+    "category": "MBC",
+    "cutoff_2023": 190.02,
+    "cutoff_2024": 188.71,
+    "cutoff_2025": 189
+  },
+  {
+    "id": "col_gct_cbe_it_SC",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_it",
+    "category": "SC",
+    "cutoff_2023": 179.91,
+    "cutoff_2024": 180.1,
+    "cutoff_2025": 180
+  },
+  {
+    "id": "col_gct_cbe_it_SCA",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_it",
+    "category": "SCA",
+    "cutoff_2023": 177.19,
+    "cutoff_2024": 175.8,
+    "cutoff_2025": 176
+  },
+  {
+    "id": "col_gct_cbe_it_ST",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_it",
+    "category": "ST",
+    "cutoff_2023": 172.11,
+    "cutoff_2024": 171.34,
+    "cutoff_2025": 172
+  },
+  {
+    "id": "col_gct_cbe_ece_OC",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_ece",
+    "category": "OC",
+    "cutoff_2023": 192.86,
+    "cutoff_2024": 192.91,
+    "cutoff_2025": 193.5
+  },
+  {
+    "id": "col_gct_cbe_ece_BC",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_ece",
+    "category": "BC",
+    "cutoff_2023": 191.15,
+    "cutoff_2024": 191.17,
+    "cutoff_2025": 191
+  },
+  {
+    "id": "col_gct_cbe_ece_BCM",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_ece",
+    "category": "BCM",
+    "cutoff_2023": 189.96,
+    "cutoff_2024": 189.74,
+    "cutoff_2025": 189.5
+  },
+  {
+    "id": "col_gct_cbe_ece_MBC",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_ece",
+    "category": "MBC",
+    "cutoff_2023": 188.64,
+    "cutoff_2024": 188.24,
+    "cutoff_2025": 188.5
+  },
+  {
+    "id": "col_gct_cbe_ece_SC",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_ece",
+    "category": "SC",
+    "cutoff_2023": 179.2,
+    "cutoff_2024": 178.8,
+    "cutoff_2025": 179.5
+  },
+  {
+    "id": "col_gct_cbe_ece_SCA",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_ece",
+    "category": "SCA",
+    "cutoff_2023": 176.68,
+    "cutoff_2024": 174.89,
+    "cutoff_2025": 175.5
+  },
+  {
+    "id": "col_gct_cbe_ece_ST",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_ece",
+    "category": "ST",
+    "cutoff_2023": 172.3,
+    "cutoff_2024": 170.97,
+    "cutoff_2025": 171.5
+  },
+  {
+    "id": "col_gct_cbe_eee_OC",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_eee",
+    "category": "OC",
+    "cutoff_2023": 190.11,
+    "cutoff_2024": 191.37,
+    "cutoff_2025": 191
+  },
+  {
+    "id": "col_gct_cbe_eee_BC",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_eee",
+    "category": "BC",
+    "cutoff_2023": 188.79,
+    "cutoff_2024": 188.67,
+    "cutoff_2025": 188.5
+  },
+  {
+    "id": "col_gct_cbe_eee_BCM",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_eee",
+    "category": "BCM",
+    "cutoff_2023": 188.12,
+    "cutoff_2024": 187.37,
+    "cutoff_2025": 187
+  },
+  {
+    "id": "col_gct_cbe_eee_MBC",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_eee",
+    "category": "MBC",
+    "cutoff_2023": 184.88,
+    "cutoff_2024": 186.22,
+    "cutoff_2025": 186
+  },
+  {
+    "id": "col_gct_cbe_eee_SC",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_eee",
+    "category": "SC",
+    "cutoff_2023": 176.38,
+    "cutoff_2024": 177.74,
+    "cutoff_2025": 177
+  },
+  {
+    "id": "col_gct_cbe_eee_SCA",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_eee",
+    "category": "SCA",
+    "cutoff_2023": 172.7,
+    "cutoff_2024": 173.14,
+    "cutoff_2025": 173
+  },
+  {
+    "id": "col_gct_cbe_eee_ST",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_eee",
+    "category": "ST",
+    "cutoff_2023": 169.68,
+    "cutoff_2024": 169.49,
+    "cutoff_2025": 169
+  },
+  {
+    "id": "col_gct_cbe_mech_OC",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_mech",
+    "category": "OC",
+    "cutoff_2023": 184.44,
+    "cutoff_2024": 184.36,
+    "cutoff_2025": 184.5
+  },
+  {
+    "id": "col_gct_cbe_mech_BC",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_mech",
+    "category": "BC",
+    "cutoff_2023": 183.22,
+    "cutoff_2024": 181.38,
+    "cutoff_2025": 182
+  },
+  {
+    "id": "col_gct_cbe_mech_BCM",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_mech",
+    "category": "BCM",
+    "cutoff_2023": 181.71,
+    "cutoff_2024": 179.9,
+    "cutoff_2025": 180.5
+  },
+  {
+    "id": "col_gct_cbe_mech_MBC",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_mech",
+    "category": "MBC",
+    "cutoff_2023": 179.29,
+    "cutoff_2024": 179.67,
+    "cutoff_2025": 179.5
+  },
+  {
+    "id": "col_gct_cbe_mech_SC",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_mech",
+    "category": "SC",
+    "cutoff_2023": 170.97,
+    "cutoff_2024": 170.03,
+    "cutoff_2025": 170.5
+  },
+  {
+    "id": "col_gct_cbe_mech_SCA",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_mech",
+    "category": "SCA",
+    "cutoff_2023": 165.43,
+    "cutoff_2024": 166.8,
+    "cutoff_2025": 166.5
+  },
+  {
+    "id": "col_gct_cbe_mech_ST",
+    "college_id": "col_gct_cbe",
+    "course_id": "col_gct_cbe_mech",
+    "category": "ST",
+    "cutoff_2023": 162.95,
+    "cutoff_2024": 162.46,
+    "cutoff_2025": 162.5
+  },
+  {
+    "id": "col_kct_cse_OC",
+    "college_id": "col_kct",
+    "course_id": "col_kct_cse",
+    "category": "OC",
+    "cutoff_2023": 193.28,
+    "cutoff_2024": 194.61,
+    "cutoff_2025": 194
+  },
+  {
+    "id": "col_kct_cse_BC",
+    "college_id": "col_kct",
+    "course_id": "col_kct_cse",
+    "category": "BC",
+    "cutoff_2023": 192.69,
+    "cutoff_2024": 191.58,
+    "cutoff_2025": 191.5
+  },
+  {
+    "id": "col_kct_cse_BCM",
+    "college_id": "col_kct",
+    "course_id": "col_kct_cse",
+    "category": "BCM",
+    "cutoff_2023": 190.78,
+    "cutoff_2024": 190.5,
+    "cutoff_2025": 190
+  },
+  {
+    "id": "col_kct_cse_MBC",
+    "college_id": "col_kct",
+    "course_id": "col_kct_cse",
+    "category": "MBC",
+    "cutoff_2023": 189.23,
+    "cutoff_2024": 188.55,
+    "cutoff_2025": 189
+  },
+  {
+    "id": "col_kct_cse_SC",
+    "college_id": "col_kct",
+    "course_id": "col_kct_cse",
+    "category": "SC",
+    "cutoff_2023": 179.22,
+    "cutoff_2024": 179.28,
+    "cutoff_2025": 180
+  },
+  {
+    "id": "col_kct_cse_SCA",
+    "college_id": "col_kct",
+    "course_id": "col_kct_cse",
+    "category": "SCA",
+    "cutoff_2023": 175.54,
+    "cutoff_2024": 175.4,
+    "cutoff_2025": 176
+  },
+  {
+    "id": "col_kct_cse_ST",
+    "college_id": "col_kct",
+    "course_id": "col_kct_cse",
+    "category": "ST",
+    "cutoff_2023": 171.07,
+    "cutoff_2024": 172.14,
+    "cutoff_2025": 172
+  },
+  {
+    "id": "col_kct_it_OC",
+    "college_id": "col_kct",
+    "course_id": "col_kct_it",
+    "category": "OC",
+    "cutoff_2023": 193.32,
+    "cutoff_2024": 192.87,
+    "cutoff_2025": 192.5
+  },
+  {
+    "id": "col_kct_it_BC",
+    "college_id": "col_kct",
+    "course_id": "col_kct_it",
+    "category": "BC",
+    "cutoff_2023": 189.18,
+    "cutoff_2024": 189.33,
+    "cutoff_2025": 190
+  },
+  {
+    "id": "col_kct_it_BCM",
+    "college_id": "col_kct",
+    "course_id": "col_kct_it",
+    "category": "BCM",
+    "cutoff_2023": 189.34,
+    "cutoff_2024": 188.44,
+    "cutoff_2025": 188.5
+  },
+  {
+    "id": "col_kct_it_MBC",
+    "college_id": "col_kct",
+    "course_id": "col_kct_it",
+    "category": "MBC",
+    "cutoff_2023": 187.11,
+    "cutoff_2024": 188.18,
+    "cutoff_2025": 187.5
+  },
+  {
+    "id": "col_kct_it_SC",
+    "college_id": "col_kct",
+    "course_id": "col_kct_it",
+    "category": "SC",
+    "cutoff_2023": 178.89,
+    "cutoff_2024": 178.4,
+    "cutoff_2025": 178.5
+  },
+  {
+    "id": "col_kct_it_SCA",
+    "college_id": "col_kct",
+    "course_id": "col_kct_it",
+    "category": "SCA",
+    "cutoff_2023": 175.19,
+    "cutoff_2024": 174.62,
+    "cutoff_2025": 174.5
+  },
+  {
+    "id": "col_kct_it_ST",
+    "college_id": "col_kct",
+    "course_id": "col_kct_it",
+    "category": "ST",
+    "cutoff_2023": 170.67,
+    "cutoff_2024": 169.95,
+    "cutoff_2025": 170.5
+  },
+  {
+    "id": "col_kct_ece_OC",
+    "college_id": "col_kct",
+    "course_id": "col_kct_ece",
+    "category": "OC",
+    "cutoff_2023": 190.76,
+    "cutoff_2024": 192.53,
+    "cutoff_2025": 192
+  },
+  {
+    "id": "col_kct_ece_BC",
+    "college_id": "col_kct",
+    "course_id": "col_kct_ece",
+    "category": "BC",
+    "cutoff_2023": 189.28,
+    "cutoff_2024": 189.08,
+    "cutoff_2025": 189.5
+  },
+  {
+    "id": "col_kct_ece_BCM",
+    "college_id": "col_kct",
+    "course_id": "col_kct_ece",
+    "category": "BCM",
+    "cutoff_2023": 188.74,
+    "cutoff_2024": 188.67,
+    "cutoff_2025": 188
+  },
+  {
+    "id": "col_kct_ece_MBC",
+    "college_id": "col_kct",
+    "course_id": "col_kct_ece",
+    "category": "MBC",
+    "cutoff_2023": 187.38,
+    "cutoff_2024": 186.28,
+    "cutoff_2025": 187
+  },
+  {
+    "id": "col_kct_ece_SC",
+    "college_id": "col_kct",
+    "course_id": "col_kct_ece",
+    "category": "SC",
+    "cutoff_2023": 179.17,
+    "cutoff_2024": 177.45,
+    "cutoff_2025": 178
+  },
+  {
+    "id": "col_kct_ece_SCA",
+    "college_id": "col_kct",
+    "course_id": "col_kct_ece",
+    "category": "SCA",
+    "cutoff_2023": 173.97,
+    "cutoff_2024": 173.47,
+    "cutoff_2025": 174
+  },
+  {
+    "id": "col_kct_ece_ST",
+    "college_id": "col_kct",
+    "course_id": "col_kct_ece",
+    "category": "ST",
+    "cutoff_2023": 170.91,
+    "cutoff_2024": 169.53,
+    "cutoff_2025": 170
+  },
+  {
+    "id": "col_kct_eee_OC",
+    "college_id": "col_kct",
+    "course_id": "col_kct_eee",
+    "category": "OC",
+    "cutoff_2023": 189.23,
+    "cutoff_2024": 189.9,
+    "cutoff_2025": 189.5
+  },
+  {
+    "id": "col_kct_eee_BC",
+    "college_id": "col_kct",
+    "course_id": "col_kct_eee",
+    "category": "BC",
+    "cutoff_2023": 188.13,
+    "cutoff_2024": 187.56,
+    "cutoff_2025": 187
+  },
+  {
+    "id": "col_kct_eee_BCM",
+    "college_id": "col_kct",
+    "course_id": "col_kct_eee",
+    "category": "BCM",
+    "cutoff_2023": 186.67,
+    "cutoff_2024": 185.72,
+    "cutoff_2025": 185.5
+  },
+  {
+    "id": "col_kct_eee_MBC",
+    "college_id": "col_kct",
+    "course_id": "col_kct_eee",
+    "category": "MBC",
+    "cutoff_2023": 183.33,
+    "cutoff_2024": 184.38,
+    "cutoff_2025": 184.5
+  },
+  {
+    "id": "col_kct_eee_SC",
+    "college_id": "col_kct",
+    "course_id": "col_kct_eee",
+    "category": "SC",
+    "cutoff_2023": 174.71,
+    "cutoff_2024": 175.16,
+    "cutoff_2025": 175.5
+  },
+  {
+    "id": "col_kct_eee_SCA",
+    "college_id": "col_kct",
+    "course_id": "col_kct_eee",
+    "category": "SCA",
+    "cutoff_2023": 171.47,
+    "cutoff_2024": 171.26,
+    "cutoff_2025": 171.5
+  },
+  {
+    "id": "col_kct_eee_ST",
+    "college_id": "col_kct",
+    "course_id": "col_kct_eee",
+    "category": "ST",
+    "cutoff_2023": 166.29,
+    "cutoff_2024": 167.94,
+    "cutoff_2025": 167.5
+  },
+  {
+    "id": "col_kct_mech_OC",
+    "college_id": "col_kct",
+    "course_id": "col_kct_mech",
+    "category": "OC",
+    "cutoff_2023": 182.2,
+    "cutoff_2024": 182.79,
+    "cutoff_2025": 183
+  },
+  {
+    "id": "col_kct_mech_BC",
+    "college_id": "col_kct",
+    "course_id": "col_kct_mech",
+    "category": "BC",
+    "cutoff_2023": 180.36,
+    "cutoff_2024": 179.94,
+    "cutoff_2025": 180.5
+  },
+  {
+    "id": "col_kct_mech_BCM",
+    "college_id": "col_kct",
+    "course_id": "col_kct_mech",
+    "category": "BCM",
+    "cutoff_2023": 179.5,
+    "cutoff_2024": 178.59,
+    "cutoff_2025": 179
+  },
+  {
+    "id": "col_kct_mech_MBC",
+    "college_id": "col_kct",
+    "course_id": "col_kct_mech",
+    "category": "MBC",
+    "cutoff_2023": 178.47,
+    "cutoff_2024": 178.66,
+    "cutoff_2025": 178
+  },
+  {
+    "id": "col_kct_mech_SC",
+    "college_id": "col_kct",
+    "course_id": "col_kct_mech",
+    "category": "SC",
+    "cutoff_2023": 168.87,
+    "cutoff_2024": 168.9,
+    "cutoff_2025": 169
+  },
+  {
+    "id": "col_kct_mech_SCA",
+    "college_id": "col_kct",
+    "course_id": "col_kct_mech",
+    "category": "SCA",
+    "cutoff_2023": 165.97,
+    "cutoff_2024": 164.74,
+    "cutoff_2025": 165
+  },
+  {
+    "id": "col_kct_mech_ST",
+    "college_id": "col_kct",
+    "course_id": "col_kct_mech",
+    "category": "ST",
+    "cutoff_2023": 161.65,
+    "cutoff_2024": 160.56,
+    "cutoff_2025": 161
+  },
+  {
+    "id": "col_cit_chn_cse_OC",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_cse",
+    "category": "OC",
+    "cutoff_2023": 193.2,
+    "cutoff_2024": 193.59,
+    "cutoff_2025": 193
+  },
+  {
+    "id": "col_cit_chn_cse_BC",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_cse",
+    "category": "BC",
+    "cutoff_2023": 191.74,
+    "cutoff_2024": 190.17,
+    "cutoff_2025": 190.5
+  },
+  {
+    "id": "col_cit_chn_cse_BCM",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_cse",
+    "category": "BCM",
+    "cutoff_2023": 189.61,
+    "cutoff_2024": 188.99,
+    "cutoff_2025": 189
+  },
+  {
+    "id": "col_cit_chn_cse_MBC",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_cse",
+    "category": "MBC",
+    "cutoff_2023": 188.96,
+    "cutoff_2024": 187.96,
+    "cutoff_2025": 188
+  },
+  {
+    "id": "col_cit_chn_cse_SC",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_cse",
+    "category": "SC",
+    "cutoff_2023": 179.67,
+    "cutoff_2024": 178.32,
+    "cutoff_2025": 179
+  },
+  {
+    "id": "col_cit_chn_cse_SCA",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_cse",
+    "category": "SCA",
+    "cutoff_2023": 175.12,
+    "cutoff_2024": 175.4,
+    "cutoff_2025": 175
+  },
+  {
+    "id": "col_cit_chn_cse_ST",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_cse",
+    "category": "ST",
+    "cutoff_2023": 170.92,
+    "cutoff_2024": 170.27,
+    "cutoff_2025": 171
+  },
+  {
+    "id": "col_cit_chn_it_OC",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_it",
+    "category": "OC",
+    "cutoff_2023": 191.07,
+    "cutoff_2024": 192,
+    "cutoff_2025": 191.5
+  },
+  {
+    "id": "col_cit_chn_it_BC",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_it",
+    "category": "BC",
+    "cutoff_2023": 189.35,
+    "cutoff_2024": 188.88,
+    "cutoff_2025": 189
+  },
+  {
+    "id": "col_cit_chn_it_BCM",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_it",
+    "category": "BCM",
+    "cutoff_2023": 188.45,
+    "cutoff_2024": 187.04,
+    "cutoff_2025": 187.5
+  },
+  {
+    "id": "col_cit_chn_it_MBC",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_it",
+    "category": "MBC",
+    "cutoff_2023": 187.4,
+    "cutoff_2024": 186.19,
+    "cutoff_2025": 186.5
+  },
+  {
+    "id": "col_cit_chn_it_SC",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_it",
+    "category": "SC",
+    "cutoff_2023": 177.33,
+    "cutoff_2024": 177.09,
+    "cutoff_2025": 177.5
+  },
+  {
+    "id": "col_cit_chn_it_SCA",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_it",
+    "category": "SCA",
+    "cutoff_2023": 173.01,
+    "cutoff_2024": 174.17,
+    "cutoff_2025": 173.5
+  },
+  {
+    "id": "col_cit_chn_it_ST",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_it",
+    "category": "ST",
+    "cutoff_2023": 169.56,
+    "cutoff_2024": 168.96,
+    "cutoff_2025": 169.5
+  },
+  {
+    "id": "col_cit_chn_ece_OC",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_ece",
+    "category": "OC",
+    "cutoff_2023": 189.89,
+    "cutoff_2024": 190.49,
+    "cutoff_2025": 191
+  },
+  {
+    "id": "col_cit_chn_ece_BC",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_ece",
+    "category": "BC",
+    "cutoff_2023": 189.07,
+    "cutoff_2024": 188.05,
+    "cutoff_2025": 188.5
+  },
+  {
+    "id": "col_cit_chn_ece_BCM",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_ece",
+    "category": "BCM",
+    "cutoff_2023": 186.05,
+    "cutoff_2024": 186.71,
+    "cutoff_2025": 187
+  },
+  {
+    "id": "col_cit_chn_ece_MBC",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_ece",
+    "category": "MBC",
+    "cutoff_2023": 185.79,
+    "cutoff_2024": 186.47,
+    "cutoff_2025": 186
+  },
+  {
+    "id": "col_cit_chn_ece_SC",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_ece",
+    "category": "SC",
+    "cutoff_2023": 177.36,
+    "cutoff_2024": 176.89,
+    "cutoff_2025": 177
+  },
+  {
+    "id": "col_cit_chn_ece_SCA",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_ece",
+    "category": "SCA",
+    "cutoff_2023": 173.76,
+    "cutoff_2024": 173.7,
+    "cutoff_2025": 173
+  },
+  {
+    "id": "col_cit_chn_ece_ST",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_ece",
+    "category": "ST",
+    "cutoff_2023": 170.24,
+    "cutoff_2024": 168.72,
+    "cutoff_2025": 169
+  },
+  {
+    "id": "col_cit_chn_eee_OC",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_eee",
+    "category": "OC",
+    "cutoff_2023": 187.44,
+    "cutoff_2024": 187.77,
+    "cutoff_2025": 188.5
+  },
+  {
+    "id": "col_cit_chn_eee_BC",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_eee",
+    "category": "BC",
+    "cutoff_2023": 185.73,
+    "cutoff_2024": 186.48,
+    "cutoff_2025": 186
+  },
+  {
+    "id": "col_cit_chn_eee_BCM",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_eee",
+    "category": "BCM",
+    "cutoff_2023": 185.1,
+    "cutoff_2024": 184.24,
+    "cutoff_2025": 184.5
+  },
+  {
+    "id": "col_cit_chn_eee_MBC",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_eee",
+    "category": "MBC",
+    "cutoff_2023": 182.81,
+    "cutoff_2024": 183.66,
+    "cutoff_2025": 183.5
+  },
+  {
+    "id": "col_cit_chn_eee_SC",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_eee",
+    "category": "SC",
+    "cutoff_2023": 173.72,
+    "cutoff_2024": 174.3,
+    "cutoff_2025": 174.5
+  },
+  {
+    "id": "col_cit_chn_eee_SCA",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_eee",
+    "category": "SCA",
+    "cutoff_2023": 171.25,
+    "cutoff_2024": 169.86,
+    "cutoff_2025": 170.5
+  },
+  {
+    "id": "col_cit_chn_eee_ST",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_eee",
+    "category": "ST",
+    "cutoff_2023": 165.71,
+    "cutoff_2024": 167.06,
+    "cutoff_2025": 166.5
+  },
+  {
+    "id": "col_cit_chn_mech_OC",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_mech",
+    "category": "OC",
+    "cutoff_2023": 182.33,
+    "cutoff_2024": 181.33,
+    "cutoff_2025": 182
+  },
+  {
+    "id": "col_cit_chn_mech_BC",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_mech",
+    "category": "BC",
+    "cutoff_2023": 179.79,
+    "cutoff_2024": 178.8,
+    "cutoff_2025": 179.5
+  },
+  {
+    "id": "col_cit_chn_mech_BCM",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_mech",
+    "category": "BCM",
+    "cutoff_2023": 176.99,
+    "cutoff_2024": 178.25,
+    "cutoff_2025": 178
+  },
+  {
+    "id": "col_cit_chn_mech_MBC",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_mech",
+    "category": "MBC",
+    "cutoff_2023": 177.23,
+    "cutoff_2024": 176.75,
+    "cutoff_2025": 177
+  },
+  {
+    "id": "col_cit_chn_mech_SC",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_mech",
+    "category": "SC",
+    "cutoff_2023": 167.76,
+    "cutoff_2024": 168.43,
+    "cutoff_2025": 168
+  },
+  {
+    "id": "col_cit_chn_mech_SCA",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_mech",
+    "category": "SCA",
+    "cutoff_2023": 165.25,
+    "cutoff_2024": 164.19,
+    "cutoff_2025": 164
+  },
+  {
+    "id": "col_cit_chn_mech_ST",
+    "college_id": "col_cit_chn",
+    "course_id": "col_cit_chn_mech",
+    "category": "ST",
+    "cutoff_2023": 159.65,
+    "cutoff_2024": 159.42,
+    "cutoff_2025": 160
+  },
+  {
+    "id": "col_rec_cse_OC",
+    "college_id": "col_rec",
+    "course_id": "col_rec_cse",
+    "category": "OC",
+    "cutoff_2023": 191.96,
+    "cutoff_2024": 191.91,
+    "cutoff_2025": 192.5
+  },
+  {
+    "id": "col_rec_cse_BC",
+    "college_id": "col_rec",
+    "course_id": "col_rec_cse",
+    "category": "BC",
+    "cutoff_2023": 189.47,
+    "cutoff_2024": 189.35,
+    "cutoff_2025": 190
+  },
+  {
+    "id": "col_rec_cse_BCM",
+    "college_id": "col_rec",
+    "course_id": "col_rec_cse",
+    "category": "BCM",
+    "cutoff_2023": 187.83,
+    "cutoff_2024": 188.29,
+    "cutoff_2025": 188.5
+  },
+  {
+    "id": "col_rec_cse_MBC",
+    "college_id": "col_rec",
+    "course_id": "col_rec_cse",
+    "category": "MBC",
+    "cutoff_2023": 187.76,
+    "cutoff_2024": 188.11,
+    "cutoff_2025": 187.5
+  },
+  {
+    "id": "col_rec_cse_SC",
+    "college_id": "col_rec",
+    "course_id": "col_rec_cse",
+    "category": "SC",
+    "cutoff_2023": 177.8,
+    "cutoff_2024": 178.98,
+    "cutoff_2025": 178.5
+  },
+  {
+    "id": "col_rec_cse_SCA",
+    "college_id": "col_rec",
+    "course_id": "col_rec_cse",
+    "category": "SCA",
+    "cutoff_2023": 173.26,
+    "cutoff_2024": 175.03,
+    "cutoff_2025": 174.5
+  },
+  {
+    "id": "col_rec_cse_ST",
+    "college_id": "col_rec",
+    "course_id": "col_rec_cse",
+    "category": "ST",
+    "cutoff_2023": 169.39,
+    "cutoff_2024": 170.63,
+    "cutoff_2025": 170.5
+  },
+  {
+    "id": "col_rec_it_OC",
+    "college_id": "col_rec",
+    "course_id": "col_rec_it",
+    "category": "OC",
+    "cutoff_2023": 192,
+    "cutoff_2024": 190.86,
+    "cutoff_2025": 191
+  },
+  {
+    "id": "col_rec_it_BC",
+    "college_id": "col_rec",
+    "course_id": "col_rec_it",
+    "category": "BC",
+    "cutoff_2023": 187.47,
+    "cutoff_2024": 188.67,
+    "cutoff_2025": 188.5
+  },
+  {
+    "id": "col_rec_it_BCM",
+    "college_id": "col_rec",
+    "course_id": "col_rec_it",
+    "category": "BCM",
+    "cutoff_2023": 186.24,
+    "cutoff_2024": 186.53,
+    "cutoff_2025": 187
+  },
+  {
+    "id": "col_rec_it_MBC",
+    "college_id": "col_rec",
+    "course_id": "col_rec_it",
+    "category": "MBC",
+    "cutoff_2023": 187.24,
+    "cutoff_2024": 185.85,
+    "cutoff_2025": 186
+  },
+  {
+    "id": "col_rec_it_SC",
+    "college_id": "col_rec",
+    "course_id": "col_rec_it",
+    "category": "SC",
+    "cutoff_2023": 176.36,
+    "cutoff_2024": 177.38,
+    "cutoff_2025": 177
+  },
+  {
+    "id": "col_rec_it_SCA",
+    "college_id": "col_rec",
+    "course_id": "col_rec_it",
+    "category": "SCA",
+    "cutoff_2023": 171.86,
+    "cutoff_2024": 173.48,
+    "cutoff_2025": 173
+  },
+  {
+    "id": "col_rec_it_ST",
+    "college_id": "col_rec",
+    "course_id": "col_rec_it",
+    "category": "ST",
+    "cutoff_2023": 170.12,
+    "cutoff_2024": 168.89,
+    "cutoff_2025": 169
+  },
+  {
+    "id": "col_rec_ece_OC",
+    "college_id": "col_rec",
+    "course_id": "col_rec_ece",
+    "category": "OC",
+    "cutoff_2023": 191.67,
+    "cutoff_2024": 189.91,
+    "cutoff_2025": 190.5
+  },
+  {
+    "id": "col_rec_ece_BC",
+    "college_id": "col_rec",
+    "course_id": "col_rec_ece",
+    "category": "BC",
+    "cutoff_2023": 187.7,
+    "cutoff_2024": 188.17,
+    "cutoff_2025": 188
+  },
+  {
+    "id": "col_rec_ece_BCM",
+    "college_id": "col_rec",
+    "course_id": "col_rec_ece",
+    "category": "BCM",
+    "cutoff_2023": 185.64,
+    "cutoff_2024": 185.94,
+    "cutoff_2025": 186.5
+  },
+  {
+    "id": "col_rec_ece_MBC",
+    "college_id": "col_rec",
+    "course_id": "col_rec_ece",
+    "category": "MBC",
+    "cutoff_2023": 186.01,
+    "cutoff_2024": 186.24,
+    "cutoff_2025": 185.5
+  },
+  {
+    "id": "col_rec_ece_SC",
+    "college_id": "col_rec",
+    "course_id": "col_rec_ece",
+    "category": "SC",
+    "cutoff_2023": 175.6,
+    "cutoff_2024": 176.65,
+    "cutoff_2025": 176.5
+  },
+  {
+    "id": "col_rec_ece_SCA",
+    "college_id": "col_rec",
+    "course_id": "col_rec_ece",
+    "category": "SCA",
+    "cutoff_2023": 173.17,
+    "cutoff_2024": 171.88,
+    "cutoff_2025": 172.5
+  },
+  {
+    "id": "col_rec_ece_ST",
+    "college_id": "col_rec",
+    "course_id": "col_rec_ece",
+    "category": "ST",
+    "cutoff_2023": 168.95,
+    "cutoff_2024": 168.74,
+    "cutoff_2025": 168.5
+  },
+  {
+    "id": "col_rec_eee_OC",
+    "college_id": "col_rec",
+    "course_id": "col_rec_eee",
+    "category": "OC",
+    "cutoff_2023": 187.33,
+    "cutoff_2024": 188.65,
+    "cutoff_2025": 188
+  },
+  {
+    "id": "col_rec_eee_BC",
+    "college_id": "col_rec",
+    "course_id": "col_rec_eee",
+    "category": "BC",
+    "cutoff_2023": 184.63,
+    "cutoff_2024": 186.06,
+    "cutoff_2025": 185.5
+  },
+  {
+    "id": "col_rec_eee_BCM",
+    "college_id": "col_rec",
+    "course_id": "col_rec_eee",
+    "category": "BCM",
+    "cutoff_2023": 184.74,
+    "cutoff_2024": 183.4,
+    "cutoff_2025": 184
+  },
+  {
+    "id": "col_rec_eee_MBC",
+    "college_id": "col_rec",
+    "course_id": "col_rec_eee",
+    "category": "MBC",
+    "cutoff_2023": 182.93,
+    "cutoff_2024": 182.31,
+    "cutoff_2025": 183
+  },
+  {
+    "id": "col_rec_eee_SC",
+    "college_id": "col_rec",
+    "course_id": "col_rec_eee",
+    "category": "SC",
+    "cutoff_2023": 172.81,
+    "cutoff_2024": 173.6,
+    "cutoff_2025": 174
+  },
+  {
+    "id": "col_rec_eee_SCA",
+    "college_id": "col_rec",
+    "course_id": "col_rec_eee",
+    "category": "SCA",
+    "cutoff_2023": 171.21,
+    "cutoff_2024": 170.07,
+    "cutoff_2025": 170
+  },
+  {
+    "id": "col_rec_eee_ST",
+    "college_id": "col_rec",
+    "course_id": "col_rec_eee",
+    "category": "ST",
+    "cutoff_2023": 165.61,
+    "cutoff_2024": 166.43,
+    "cutoff_2025": 166
+  },
+  {
+    "id": "col_rec_mech_OC",
+    "college_id": "col_rec",
+    "course_id": "col_rec_mech",
+    "category": "OC",
+    "cutoff_2023": 180.35,
+    "cutoff_2024": 181.66,
+    "cutoff_2025": 181.5
+  },
+  {
+    "id": "col_rec_mech_BC",
+    "college_id": "col_rec",
+    "course_id": "col_rec_mech",
+    "category": "BC",
+    "cutoff_2023": 179.95,
+    "cutoff_2024": 179,
+    "cutoff_2025": 179
+  },
+  {
+    "id": "col_rec_mech_BCM",
+    "college_id": "col_rec",
+    "course_id": "col_rec_mech",
+    "category": "BCM",
+    "cutoff_2023": 178.23,
+    "cutoff_2024": 178.09,
+    "cutoff_2025": 177.5
+  },
+  {
+    "id": "col_rec_mech_MBC",
+    "college_id": "col_rec",
+    "course_id": "col_rec_mech",
+    "category": "MBC",
+    "cutoff_2023": 177.3,
+    "cutoff_2024": 176.41,
+    "cutoff_2025": 176.5
+  },
+  {
+    "id": "col_rec_mech_SC",
+    "college_id": "col_rec",
+    "course_id": "col_rec_mech",
+    "category": "SC",
+    "cutoff_2023": 168.54,
+    "cutoff_2024": 166.77,
+    "cutoff_2025": 167.5
+  },
+  {
+    "id": "col_rec_mech_SCA",
+    "college_id": "col_rec",
+    "course_id": "col_rec_mech",
+    "category": "SCA",
+    "cutoff_2023": 164.37,
+    "cutoff_2024": 164.1,
+    "cutoff_2025": 163.5
+  },
+  {
+    "id": "col_rec_mech_ST",
+    "college_id": "col_rec",
+    "course_id": "col_rec_mech",
+    "category": "ST",
+    "cutoff_2023": 159.78,
+    "cutoff_2024": 158.89,
+    "cutoff_2025": 159.5
+  },
+  {
+    "id": "col_mepco_cse_OC",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_cse",
+    "category": "OC",
+    "cutoff_2023": 185.3,
+    "cutoff_2024": 185.34,
+    "cutoff_2025": 185
+  },
+  {
+    "id": "col_mepco_cse_BC",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_cse",
+    "category": "BC",
+    "cutoff_2023": 182.16,
+    "cutoff_2024": 181.97,
+    "cutoff_2025": 182.5
+  },
+  {
+    "id": "col_mepco_cse_BCM",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_cse",
+    "category": "BCM",
+    "cutoff_2023": 180.93,
+    "cutoff_2024": 181.12,
+    "cutoff_2025": 181
+  },
+  {
+    "id": "col_mepco_cse_MBC",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_cse",
+    "category": "MBC",
+    "cutoff_2023": 180.71,
+    "cutoff_2024": 180.46,
+    "cutoff_2025": 180
+  },
+  {
+    "id": "col_mepco_cse_SC",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_cse",
+    "category": "SC",
+    "cutoff_2023": 170.43,
+    "cutoff_2024": 170.52,
+    "cutoff_2025": 171
+  },
+  {
+    "id": "col_mepco_cse_SCA",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_cse",
+    "category": "SCA",
+    "cutoff_2023": 167.48,
+    "cutoff_2024": 166.91,
+    "cutoff_2025": 167
+  },
+  {
+    "id": "col_mepco_cse_ST",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_cse",
+    "category": "ST",
+    "cutoff_2023": 163.28,
+    "cutoff_2024": 162.88,
+    "cutoff_2025": 163
+  },
+  {
+    "id": "col_mepco_it_OC",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_it",
+    "category": "OC",
+    "cutoff_2023": 183.72,
+    "cutoff_2024": 183.09,
+    "cutoff_2025": 183.5
+  },
+  {
+    "id": "col_mepco_it_BC",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_it",
+    "category": "BC",
+    "cutoff_2023": 180.32,
+    "cutoff_2024": 180.46,
+    "cutoff_2025": 181
+  },
+  {
+    "id": "col_mepco_it_BCM",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_it",
+    "category": "BCM",
+    "cutoff_2023": 180.09,
+    "cutoff_2024": 179.74,
+    "cutoff_2025": 179.5
+  },
+  {
+    "id": "col_mepco_it_MBC",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_it",
+    "category": "MBC",
+    "cutoff_2023": 179.36,
+    "cutoff_2024": 178.47,
+    "cutoff_2025": 178.5
+  },
+  {
+    "id": "col_mepco_it_SC",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_it",
+    "category": "SC",
+    "cutoff_2023": 170.09,
+    "cutoff_2024": 169.16,
+    "cutoff_2025": 169.5
+  },
+  {
+    "id": "col_mepco_it_SCA",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_it",
+    "category": "SCA",
+    "cutoff_2023": 166.21,
+    "cutoff_2024": 165.48,
+    "cutoff_2025": 165.5
+  },
+  {
+    "id": "col_mepco_it_ST",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_it",
+    "category": "ST",
+    "cutoff_2023": 160.38,
+    "cutoff_2024": 161.2,
+    "cutoff_2025": 161.5
+  },
+  {
+    "id": "col_mepco_ece_OC",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_ece",
+    "category": "OC",
+    "cutoff_2023": 182.1,
+    "cutoff_2024": 182.92,
+    "cutoff_2025": 183
+  },
+  {
+    "id": "col_mepco_ece_BC",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_ece",
+    "category": "BC",
+    "cutoff_2023": 179.56,
+    "cutoff_2024": 180,
+    "cutoff_2025": 180.5
+  },
+  {
+    "id": "col_mepco_ece_BCM",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_ece",
+    "category": "BCM",
+    "cutoff_2023": 178.35,
+    "cutoff_2024": 178.32,
+    "cutoff_2025": 179
+  },
+  {
+    "id": "col_mepco_ece_MBC",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_ece",
+    "category": "MBC",
+    "cutoff_2023": 177.04,
+    "cutoff_2024": 177.98,
+    "cutoff_2025": 178
+  },
+  {
+    "id": "col_mepco_ece_SC",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_ece",
+    "category": "SC",
+    "cutoff_2023": 169.35,
+    "cutoff_2024": 169.67,
+    "cutoff_2025": 169
+  },
+  {
+    "id": "col_mepco_ece_SCA",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_ece",
+    "category": "SCA",
+    "cutoff_2023": 165.39,
+    "cutoff_2024": 165.08,
+    "cutoff_2025": 165
+  },
+  {
+    "id": "col_mepco_ece_ST",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_ece",
+    "category": "ST",
+    "cutoff_2023": 161.42,
+    "cutoff_2024": 160.75,
+    "cutoff_2025": 161
+  },
+  {
+    "id": "col_mepco_eee_OC",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_eee",
+    "category": "OC",
+    "cutoff_2023": 179.92,
+    "cutoff_2024": 180.05,
+    "cutoff_2025": 180.5
+  },
+  {
+    "id": "col_mepco_eee_BC",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_eee",
+    "category": "BC",
+    "cutoff_2023": 177.34,
+    "cutoff_2024": 178.69,
+    "cutoff_2025": 178
+  },
+  {
+    "id": "col_mepco_eee_BCM",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_eee",
+    "category": "BCM",
+    "cutoff_2023": 176.36,
+    "cutoff_2024": 176.91,
+    "cutoff_2025": 176.5
+  },
+  {
+    "id": "col_mepco_eee_MBC",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_eee",
+    "category": "MBC",
+    "cutoff_2023": 175.16,
+    "cutoff_2024": 175.64,
+    "cutoff_2025": 175.5
+  },
+  {
+    "id": "col_mepco_eee_SC",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_eee",
+    "category": "SC",
+    "cutoff_2023": 165.27,
+    "cutoff_2024": 166.02,
+    "cutoff_2025": 166.5
+  },
+  {
+    "id": "col_mepco_eee_SCA",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_eee",
+    "category": "SCA",
+    "cutoff_2023": 162.81,
+    "cutoff_2024": 162.62,
+    "cutoff_2025": 162.5
+  },
+  {
+    "id": "col_mepco_eee_ST",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_eee",
+    "category": "ST",
+    "cutoff_2023": 159.16,
+    "cutoff_2024": 157.83,
+    "cutoff_2025": 158.5
+  },
+  {
+    "id": "col_mepco_mech_OC",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_mech",
+    "category": "OC",
+    "cutoff_2023": 175.01,
+    "cutoff_2024": 173.91,
+    "cutoff_2025": 174
+  },
+  {
+    "id": "col_mepco_mech_BC",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_mech",
+    "category": "BC",
+    "cutoff_2023": 170.76,
+    "cutoff_2024": 171.7,
+    "cutoff_2025": 171.5
+  },
+  {
+    "id": "col_mepco_mech_BCM",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_mech",
+    "category": "BCM",
+    "cutoff_2023": 169.13,
+    "cutoff_2024": 170.64,
+    "cutoff_2025": 170
+  },
+  {
+    "id": "col_mepco_mech_MBC",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_mech",
+    "category": "MBC",
+    "cutoff_2023": 168.62,
+    "cutoff_2024": 169.27,
+    "cutoff_2025": 169
+  },
+  {
+    "id": "col_mepco_mech_SC",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_mech",
+    "category": "SC",
+    "cutoff_2023": 160.91,
+    "cutoff_2024": 159.35,
+    "cutoff_2025": 160
+  },
+  {
+    "id": "col_mepco_mech_SCA",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_mech",
+    "category": "SCA",
+    "cutoff_2023": 155.02,
+    "cutoff_2024": 156.72,
+    "cutoff_2025": 156
+  },
+  {
+    "id": "col_mepco_mech_ST",
+    "college_id": "col_mepco",
+    "course_id": "col_mepco_mech",
+    "category": "ST",
+    "cutoff_2023": 150.92,
+    "cutoff_2024": 151.5,
+    "cutoff_2025": 152
+  },
+  {
+    "id": "col_svce_cse_OC",
+    "college_id": "col_svce",
+    "course_id": "col_svce_cse",
+    "category": "OC",
+    "cutoff_2023": 191.93,
+    "cutoff_2024": 191.61,
+    "cutoff_2025": 192
+  },
+  {
+    "id": "col_svce_cse_BC",
+    "college_id": "col_svce",
+    "course_id": "col_svce_cse",
+    "category": "BC",
+    "cutoff_2023": 189.66,
+    "cutoff_2024": 190.13,
+    "cutoff_2025": 189.5
+  },
+  {
+    "id": "col_svce_cse_BCM",
+    "college_id": "col_svce",
+    "course_id": "col_svce_cse",
+    "category": "BCM",
+    "cutoff_2023": 189.2,
+    "cutoff_2024": 188.12,
+    "cutoff_2025": 188
+  },
+  {
+    "id": "col_svce_cse_MBC",
+    "college_id": "col_svce",
+    "course_id": "col_svce_cse",
+    "category": "MBC",
+    "cutoff_2023": 185.86,
+    "cutoff_2024": 187.25,
+    "cutoff_2025": 187
+  },
+  {
+    "id": "col_svce_cse_SC",
+    "college_id": "col_svce",
+    "course_id": "col_svce_cse",
+    "category": "SC",
+    "cutoff_2023": 177.29,
+    "cutoff_2024": 177.38,
+    "cutoff_2025": 178
+  },
+  {
+    "id": "col_svce_cse_SCA",
+    "college_id": "col_svce",
+    "course_id": "col_svce_cse",
+    "category": "SCA",
+    "cutoff_2023": 173.12,
+    "cutoff_2024": 174.23,
+    "cutoff_2025": 174
+  },
+  {
+    "id": "col_svce_cse_ST",
+    "college_id": "col_svce",
+    "course_id": "col_svce_cse",
+    "category": "ST",
+    "cutoff_2023": 169.09,
+    "cutoff_2024": 169.71,
+    "cutoff_2025": 170
+  },
+  {
+    "id": "col_svce_it_OC",
+    "college_id": "col_svce",
+    "course_id": "col_svce_it",
+    "category": "OC",
+    "cutoff_2023": 190.09,
+    "cutoff_2024": 190.82,
+    "cutoff_2025": 190.5
+  },
+  {
+    "id": "col_svce_it_BC",
+    "college_id": "col_svce",
+    "course_id": "col_svce_it",
+    "category": "BC",
+    "cutoff_2023": 187.98,
+    "cutoff_2024": 187.67,
+    "cutoff_2025": 188
+  },
+  {
+    "id": "col_svce_it_BCM",
+    "college_id": "col_svce",
+    "course_id": "col_svce_it",
+    "category": "BCM",
+    "cutoff_2023": 187.4,
+    "cutoff_2024": 186.5,
+    "cutoff_2025": 186.5
+  },
+  {
+    "id": "col_svce_it_MBC",
+    "college_id": "col_svce",
+    "course_id": "col_svce_it",
+    "category": "MBC",
+    "cutoff_2023": 185.42,
+    "cutoff_2024": 186.04,
+    "cutoff_2025": 185.5
+  },
+  {
+    "id": "col_svce_it_SC",
+    "college_id": "col_svce",
+    "course_id": "col_svce_it",
+    "category": "SC",
+    "cutoff_2023": 177.41,
+    "cutoff_2024": 176.5,
+    "cutoff_2025": 176.5
+  },
+  {
+    "id": "col_svce_it_SCA",
+    "college_id": "col_svce",
+    "course_id": "col_svce_it",
+    "category": "SCA",
+    "cutoff_2023": 173.39,
+    "cutoff_2024": 173.1,
+    "cutoff_2025": 172.5
+  },
+  {
+    "id": "col_svce_it_ST",
+    "college_id": "col_svce",
+    "course_id": "col_svce_it",
+    "category": "ST",
+    "cutoff_2023": 168.65,
+    "cutoff_2024": 168.04,
+    "cutoff_2025": 168.5
+  },
+  {
+    "id": "col_svce_ece_OC",
+    "college_id": "col_svce",
+    "course_id": "col_svce_ece",
+    "category": "OC",
+    "cutoff_2023": 190.28,
+    "cutoff_2024": 190.74,
+    "cutoff_2025": 190
+  },
+  {
+    "id": "col_svce_ece_BC",
+    "college_id": "col_svce",
+    "course_id": "col_svce_ece",
+    "category": "BC",
+    "cutoff_2023": 187.57,
+    "cutoff_2024": 187.99,
+    "cutoff_2025": 187.5
+  },
+  {
+    "id": "col_svce_ece_BCM",
+    "college_id": "col_svce",
+    "course_id": "col_svce_ece",
+    "category": "BCM",
+    "cutoff_2023": 185.99,
+    "cutoff_2024": 186.63,
+    "cutoff_2025": 186
+  },
+  {
+    "id": "col_svce_ece_MBC",
+    "college_id": "col_svce",
+    "course_id": "col_svce_ece",
+    "category": "MBC",
+    "cutoff_2023": 185.75,
+    "cutoff_2024": 185.31,
+    "cutoff_2025": 185
+  },
+  {
+    "id": "col_svce_ece_SC",
+    "college_id": "col_svce",
+    "course_id": "col_svce_ece",
+    "category": "SC",
+    "cutoff_2023": 176.03,
+    "cutoff_2024": 175.35,
+    "cutoff_2025": 176
+  },
+  {
+    "id": "col_svce_ece_SCA",
+    "college_id": "col_svce",
+    "course_id": "col_svce_ece",
+    "category": "SCA",
+    "cutoff_2023": 171.66,
+    "cutoff_2024": 172.05,
+    "cutoff_2025": 172
+  },
+  {
+    "id": "col_svce_ece_ST",
+    "college_id": "col_svce",
+    "course_id": "col_svce_ece",
+    "category": "ST",
+    "cutoff_2023": 166.78,
+    "cutoff_2024": 168.4,
+    "cutoff_2025": 168
+  },
+  {
+    "id": "col_svce_eee_OC",
+    "college_id": "col_svce",
+    "course_id": "col_svce_eee",
+    "category": "OC",
+    "cutoff_2023": 188.32,
+    "cutoff_2024": 188.19,
+    "cutoff_2025": 187.5
+  },
+  {
+    "id": "col_svce_eee_BC",
+    "college_id": "col_svce",
+    "course_id": "col_svce_eee",
+    "category": "BC",
+    "cutoff_2023": 184.23,
+    "cutoff_2024": 185.54,
+    "cutoff_2025": 185
+  },
+  {
+    "id": "col_svce_eee_BCM",
+    "college_id": "col_svce",
+    "course_id": "col_svce_eee",
+    "category": "BCM",
+    "cutoff_2023": 182.37,
+    "cutoff_2024": 183.26,
+    "cutoff_2025": 183.5
+  },
+  {
+    "id": "col_svce_eee_MBC",
+    "college_id": "col_svce",
+    "course_id": "col_svce_eee",
+    "category": "MBC",
+    "cutoff_2023": 182.63,
+    "cutoff_2024": 181.77,
+    "cutoff_2025": 182.5
+  },
+  {
+    "id": "col_svce_eee_SC",
+    "college_id": "col_svce",
+    "course_id": "col_svce_eee",
+    "category": "SC",
+    "cutoff_2023": 173.89,
+    "cutoff_2024": 174.11,
+    "cutoff_2025": 173.5
+  },
+  {
+    "id": "col_svce_eee_SCA",
+    "college_id": "col_svce",
+    "course_id": "col_svce_eee",
+    "category": "SCA",
+    "cutoff_2023": 170.43,
+    "cutoff_2024": 168.84,
+    "cutoff_2025": 169.5
+  },
+  {
+    "id": "col_svce_eee_ST",
+    "college_id": "col_svce",
+    "course_id": "col_svce_eee",
+    "category": "ST",
+    "cutoff_2023": 166.33,
+    "cutoff_2024": 165.22,
+    "cutoff_2025": 165.5
+  },
+  {
+    "id": "col_svce_mech_OC",
+    "college_id": "col_svce",
+    "course_id": "col_svce_mech",
+    "category": "OC",
+    "cutoff_2023": 181.06,
+    "cutoff_2024": 180.61,
+    "cutoff_2025": 181
+  },
+  {
+    "id": "col_svce_mech_BC",
+    "college_id": "col_svce",
+    "course_id": "col_svce_mech",
+    "category": "BC",
+    "cutoff_2023": 178.3,
+    "cutoff_2024": 179.25,
+    "cutoff_2025": 178.5
+  },
+  {
+    "id": "col_svce_mech_BCM",
+    "college_id": "col_svce",
+    "course_id": "col_svce_mech",
+    "category": "BCM",
+    "cutoff_2023": 176.46,
+    "cutoff_2024": 176.68,
+    "cutoff_2025": 177
+  },
+  {
+    "id": "col_svce_mech_MBC",
+    "college_id": "col_svce",
+    "course_id": "col_svce_mech",
+    "category": "MBC",
+    "cutoff_2023": 177.21,
+    "cutoff_2024": 175.34,
+    "cutoff_2025": 176
+  },
+  {
+    "id": "col_svce_mech_SC",
+    "college_id": "col_svce",
+    "course_id": "col_svce_mech",
+    "category": "SC",
+    "cutoff_2023": 168.18,
+    "cutoff_2024": 167.36,
+    "cutoff_2025": 167
+  },
+  {
+    "id": "col_svce_mech_SCA",
+    "college_id": "col_svce",
+    "course_id": "col_svce_mech",
+    "category": "SCA",
+    "cutoff_2023": 162.31,
+    "cutoff_2024": 163.42,
+    "cutoff_2025": 163
+  },
+  {
+    "id": "col_svce_mech_ST",
+    "college_id": "col_svce",
+    "course_id": "col_svce_mech",
+    "category": "ST",
+    "cutoff_2023": 158.11,
+    "cutoff_2024": 159.16,
+    "cutoff_2025": 159
+  },
+  {
+    "id": "col_sairam_cse_OC",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_cse",
+    "category": "OC",
+    "cutoff_2023": 184.37,
+    "cutoff_2024": 184.76,
+    "cutoff_2025": 185
+  },
+  {
+    "id": "col_sairam_cse_BC",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_cse",
+    "category": "BC",
+    "cutoff_2023": 181.67,
+    "cutoff_2024": 183.1,
+    "cutoff_2025": 182.5
+  },
+  {
+    "id": "col_sairam_cse_BCM",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_cse",
+    "category": "BCM",
+    "cutoff_2023": 182.04,
+    "cutoff_2024": 180.82,
+    "cutoff_2025": 181
+  },
+  {
+    "id": "col_sairam_cse_MBC",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_cse",
+    "category": "MBC",
+    "cutoff_2023": 180.49,
+    "cutoff_2024": 180.14,
+    "cutoff_2025": 180
+  },
+  {
+    "id": "col_sairam_cse_SC",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_cse",
+    "category": "SC",
+    "cutoff_2023": 171.52,
+    "cutoff_2024": 170.89,
+    "cutoff_2025": 171
+  },
+  {
+    "id": "col_sairam_cse_SCA",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_cse",
+    "category": "SCA",
+    "cutoff_2023": 166.86,
+    "cutoff_2024": 167.59,
+    "cutoff_2025": 167
+  },
+  {
+    "id": "col_sairam_cse_ST",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_cse",
+    "category": "ST",
+    "cutoff_2023": 162.28,
+    "cutoff_2024": 163.22,
+    "cutoff_2025": 163
+  },
+  {
+    "id": "col_sairam_it_OC",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_it",
+    "category": "OC",
+    "cutoff_2023": 182.46,
+    "cutoff_2024": 183.54,
+    "cutoff_2025": 183.5
+  },
+  {
+    "id": "col_sairam_it_BC",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_it",
+    "category": "BC",
+    "cutoff_2023": 180.59,
+    "cutoff_2024": 180.61,
+    "cutoff_2025": 181
+  },
+  {
+    "id": "col_sairam_it_BCM",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_it",
+    "category": "BCM",
+    "cutoff_2023": 180.01,
+    "cutoff_2024": 179.39,
+    "cutoff_2025": 179.5
+  },
+  {
+    "id": "col_sairam_it_MBC",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_it",
+    "category": "MBC",
+    "cutoff_2023": 177.36,
+    "cutoff_2024": 177.86,
+    "cutoff_2025": 178.5
+  },
+  {
+    "id": "col_sairam_it_SC",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_it",
+    "category": "SC",
+    "cutoff_2023": 168.66,
+    "cutoff_2024": 168.94,
+    "cutoff_2025": 169.5
+  },
+  {
+    "id": "col_sairam_it_SCA",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_it",
+    "category": "SCA",
+    "cutoff_2023": 165.5,
+    "cutoff_2024": 165.01,
+    "cutoff_2025": 165.5
+  },
+  {
+    "id": "col_sairam_it_ST",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_it",
+    "category": "ST",
+    "cutoff_2023": 162.28,
+    "cutoff_2024": 161.64,
+    "cutoff_2025": 161.5
+  },
+  {
+    "id": "col_sairam_ece_OC",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_ece",
+    "category": "OC",
+    "cutoff_2023": 183.01,
+    "cutoff_2024": 183.12,
+    "cutoff_2025": 183
+  },
+  {
+    "id": "col_sairam_ece_BC",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_ece",
+    "category": "BC",
+    "cutoff_2023": 181.23,
+    "cutoff_2024": 180.19,
+    "cutoff_2025": 180.5
+  },
+  {
+    "id": "col_sairam_ece_BCM",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_ece",
+    "category": "BCM",
+    "cutoff_2023": 178.98,
+    "cutoff_2024": 179.62,
+    "cutoff_2025": 179
+  },
+  {
+    "id": "col_sairam_ece_MBC",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_ece",
+    "category": "MBC",
+    "cutoff_2023": 178.13,
+    "cutoff_2024": 177.72,
+    "cutoff_2025": 178
+  },
+  {
+    "id": "col_sairam_ece_SC",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_ece",
+    "category": "SC",
+    "cutoff_2023": 170.17,
+    "cutoff_2024": 168.91,
+    "cutoff_2025": 169
+  },
+  {
+    "id": "col_sairam_ece_SCA",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_ece",
+    "category": "SCA",
+    "cutoff_2023": 165.29,
+    "cutoff_2024": 164.61,
+    "cutoff_2025": 165
+  },
+  {
+    "id": "col_sairam_ece_ST",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_ece",
+    "category": "ST",
+    "cutoff_2023": 161.21,
+    "cutoff_2024": 160.8,
+    "cutoff_2025": 161
+  },
+  {
+    "id": "col_sairam_eee_OC",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_eee",
+    "category": "OC",
+    "cutoff_2023": 180.13,
+    "cutoff_2024": 180.33,
+    "cutoff_2025": 180.5
+  },
+  {
+    "id": "col_sairam_eee_BC",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_eee",
+    "category": "BC",
+    "cutoff_2023": 179.12,
+    "cutoff_2024": 178.16,
+    "cutoff_2025": 178
+  },
+  {
+    "id": "col_sairam_eee_BCM",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_eee",
+    "category": "BCM",
+    "cutoff_2023": 176.53,
+    "cutoff_2024": 176.87,
+    "cutoff_2025": 176.5
+  },
+  {
+    "id": "col_sairam_eee_MBC",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_eee",
+    "category": "MBC",
+    "cutoff_2023": 175.19,
+    "cutoff_2024": 175.63,
+    "cutoff_2025": 175.5
+  },
+  {
+    "id": "col_sairam_eee_SC",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_eee",
+    "category": "SC",
+    "cutoff_2023": 165.82,
+    "cutoff_2024": 166.85,
+    "cutoff_2025": 166.5
+  },
+  {
+    "id": "col_sairam_eee_SCA",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_eee",
+    "category": "SCA",
+    "cutoff_2023": 162.1,
+    "cutoff_2024": 162.35,
+    "cutoff_2025": 162.5
+  },
+  {
+    "id": "col_sairam_eee_ST",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_eee",
+    "category": "ST",
+    "cutoff_2023": 159.23,
+    "cutoff_2024": 158.68,
+    "cutoff_2025": 158.5
+  },
+  {
+    "id": "col_sairam_mech_OC",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_mech",
+    "category": "OC",
+    "cutoff_2023": 173.96,
+    "cutoff_2024": 174.28,
+    "cutoff_2025": 174
+  },
+  {
+    "id": "col_sairam_mech_BC",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_mech",
+    "category": "BC",
+    "cutoff_2023": 170.49,
+    "cutoff_2024": 172.25,
+    "cutoff_2025": 171.5
+  },
+  {
+    "id": "col_sairam_mech_BCM",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_mech",
+    "category": "BCM",
+    "cutoff_2023": 169.66,
+    "cutoff_2024": 170.71,
+    "cutoff_2025": 170
+  },
+  {
+    "id": "col_sairam_mech_MBC",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_mech",
+    "category": "MBC",
+    "cutoff_2023": 168.39,
+    "cutoff_2024": 169.51,
+    "cutoff_2025": 169
+  },
+  {
+    "id": "col_sairam_mech_SC",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_mech",
+    "category": "SC",
+    "cutoff_2023": 161.2,
+    "cutoff_2024": 159.36,
+    "cutoff_2025": 160
+  },
+  {
+    "id": "col_sairam_mech_SCA",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_mech",
+    "category": "SCA",
+    "cutoff_2023": 156.33,
+    "cutoff_2024": 155.54,
+    "cutoff_2025": 156
+  },
+  {
+    "id": "col_sairam_mech_ST",
+    "college_id": "col_sairam",
+    "course_id": "col_sairam_mech",
+    "category": "ST",
+    "cutoff_2023": 151.09,
+    "cutoff_2024": 151.84,
+    "cutoff_2025": 152
+  },
+  {
+    "id": "col_gct_tanjore_cse_OC",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_cse",
+    "category": "OC",
+    "cutoff_2023": 175.87,
+    "cutoff_2024": 175.02,
+    "cutoff_2025": 175
+  },
+  {
+    "id": "col_gct_tanjore_cse_BC",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_cse",
+    "category": "BC",
+    "cutoff_2023": 172.83,
+    "cutoff_2024": 172.38,
+    "cutoff_2025": 172.5
+  },
+  {
+    "id": "col_gct_tanjore_cse_BCM",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_cse",
+    "category": "BCM",
+    "cutoff_2023": 170.99,
+    "cutoff_2024": 170.45,
+    "cutoff_2025": 171
+  },
+  {
+    "id": "col_gct_tanjore_cse_MBC",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_cse",
+    "category": "MBC",
+    "cutoff_2023": 169.42,
+    "cutoff_2024": 169.42,
+    "cutoff_2025": 170
+  },
+  {
+    "id": "col_gct_tanjore_cse_SC",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_cse",
+    "category": "SC",
+    "cutoff_2023": 162.09,
+    "cutoff_2024": 160.74,
+    "cutoff_2025": 161
+  },
+  {
+    "id": "col_gct_tanjore_cse_SCA",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_cse",
+    "category": "SCA",
+    "cutoff_2023": 158.17,
+    "cutoff_2024": 156.44,
+    "cutoff_2025": 157
+  },
+  {
+    "id": "col_gct_tanjore_cse_ST",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_cse",
+    "category": "ST",
+    "cutoff_2023": 152.07,
+    "cutoff_2024": 153.71,
+    "cutoff_2025": 153
+  },
+  {
+    "id": "col_gct_tanjore_it_OC",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_it",
+    "category": "OC",
+    "cutoff_2023": 173.13,
+    "cutoff_2024": 174.04,
+    "cutoff_2025": 173.5
+  },
+  {
+    "id": "col_gct_tanjore_it_BC",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_it",
+    "category": "BC",
+    "cutoff_2023": 170.03,
+    "cutoff_2024": 171.22,
+    "cutoff_2025": 171
+  },
+  {
+    "id": "col_gct_tanjore_it_BCM",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_it",
+    "category": "BCM",
+    "cutoff_2023": 168.75,
+    "cutoff_2024": 169.36,
+    "cutoff_2025": 169.5
+  },
+  {
+    "id": "col_gct_tanjore_it_MBC",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_it",
+    "category": "MBC",
+    "cutoff_2023": 169.57,
+    "cutoff_2024": 168.89,
+    "cutoff_2025": 168.5
+  },
+  {
+    "id": "col_gct_tanjore_it_SC",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_it",
+    "category": "SC",
+    "cutoff_2023": 158.45,
+    "cutoff_2024": 159.86,
+    "cutoff_2025": 159.5
+  },
+  {
+    "id": "col_gct_tanjore_it_SCA",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_it",
+    "category": "SCA",
+    "cutoff_2023": 156.25,
+    "cutoff_2024": 155.91,
+    "cutoff_2025": 155.5
+  },
+  {
+    "id": "col_gct_tanjore_it_ST",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_it",
+    "category": "ST",
+    "cutoff_2023": 151.22,
+    "cutoff_2024": 151.65,
+    "cutoff_2025": 151.5
+  },
+  {
+    "id": "col_gct_tanjore_ece_OC",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_ece",
+    "category": "OC",
+    "cutoff_2023": 172.43,
+    "cutoff_2024": 173.49,
+    "cutoff_2025": 173
+  },
+  {
+    "id": "col_gct_tanjore_ece_BC",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_ece",
+    "category": "BC",
+    "cutoff_2023": 171.34,
+    "cutoff_2024": 171.12,
+    "cutoff_2025": 170.5
+  },
+  {
+    "id": "col_gct_tanjore_ece_BCM",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_ece",
+    "category": "BCM",
+    "cutoff_2023": 170.21,
+    "cutoff_2024": 169.58,
+    "cutoff_2025": 169
+  },
+  {
+    "id": "col_gct_tanjore_ece_MBC",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_ece",
+    "category": "MBC",
+    "cutoff_2023": 168.76,
+    "cutoff_2024": 168.51,
+    "cutoff_2025": 168
+  },
+  {
+    "id": "col_gct_tanjore_ece_SC",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_ece",
+    "category": "SC",
+    "cutoff_2023": 157.76,
+    "cutoff_2024": 159.02,
+    "cutoff_2025": 159
+  },
+  {
+    "id": "col_gct_tanjore_ece_SCA",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_ece",
+    "category": "SCA",
+    "cutoff_2023": 156.23,
+    "cutoff_2024": 154.83,
+    "cutoff_2025": 155
+  },
+  {
+    "id": "col_gct_tanjore_ece_ST",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_ece",
+    "category": "ST",
+    "cutoff_2023": 149.86,
+    "cutoff_2024": 150.48,
+    "cutoff_2025": 151
+  },
+  {
+    "id": "col_gct_tanjore_eee_OC",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_eee",
+    "category": "OC",
+    "cutoff_2023": 171.59,
+    "cutoff_2024": 170.07,
+    "cutoff_2025": 170.5
+  },
+  {
+    "id": "col_gct_tanjore_eee_BC",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_eee",
+    "category": "BC",
+    "cutoff_2023": 167.42,
+    "cutoff_2024": 168.29,
+    "cutoff_2025": 168
+  },
+  {
+    "id": "col_gct_tanjore_eee_BCM",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_eee",
+    "category": "BCM",
+    "cutoff_2023": 165.29,
+    "cutoff_2024": 166.73,
+    "cutoff_2025": 166.5
+  },
+  {
+    "id": "col_gct_tanjore_eee_MBC",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_eee",
+    "category": "MBC",
+    "cutoff_2023": 166.15,
+    "cutoff_2024": 164.83,
+    "cutoff_2025": 165.5
+  },
+  {
+    "id": "col_gct_tanjore_eee_SC",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_eee",
+    "category": "SC",
+    "cutoff_2023": 155.56,
+    "cutoff_2024": 155.96,
+    "cutoff_2025": 156.5
+  },
+  {
+    "id": "col_gct_tanjore_eee_SCA",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_eee",
+    "category": "SCA",
+    "cutoff_2023": 152.33,
+    "cutoff_2024": 152.77,
+    "cutoff_2025": 152.5
+  },
+  {
+    "id": "col_gct_tanjore_eee_ST",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_eee",
+    "category": "ST",
+    "cutoff_2023": 147.51,
+    "cutoff_2024": 148.81,
+    "cutoff_2025": 148.5
+  },
+  {
+    "id": "col_gct_tanjore_mech_OC",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_mech",
+    "category": "OC",
+    "cutoff_2023": 163.07,
+    "cutoff_2024": 164.2,
+    "cutoff_2025": 164
+  },
+  {
+    "id": "col_gct_tanjore_mech_BC",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_mech",
+    "category": "BC",
+    "cutoff_2023": 161.8,
+    "cutoff_2024": 162.12,
+    "cutoff_2025": 161.5
+  },
+  {
+    "id": "col_gct_tanjore_mech_BCM",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_mech",
+    "category": "BCM",
+    "cutoff_2023": 159.92,
+    "cutoff_2024": 159.54,
+    "cutoff_2025": 160
+  },
+  {
+    "id": "col_gct_tanjore_mech_MBC",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_mech",
+    "category": "MBC",
+    "cutoff_2023": 157.94,
+    "cutoff_2024": 158.5,
+    "cutoff_2025": 159
+  },
+  {
+    "id": "col_gct_tanjore_mech_SC",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_mech",
+    "category": "SC",
+    "cutoff_2023": 149.42,
+    "cutoff_2024": 149.74,
+    "cutoff_2025": 150
+  },
+  {
+    "id": "col_gct_tanjore_mech_SCA",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_mech",
+    "category": "SCA",
+    "cutoff_2023": 147.19,
+    "cutoff_2024": 146.57,
+    "cutoff_2025": 146
+  },
+  {
+    "id": "col_gct_tanjore_mech_ST",
+    "college_id": "col_gct_tanjore",
+    "course_id": "col_gct_tanjore_mech",
+    "category": "ST",
+    "cutoff_2023": 141.1,
+    "cutoff_2024": 141.72,
+    "cutoff_2025": 142
+  },
+  {
+    "id": "col_sastra_cse_OC",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_cse",
+    "category": "OC",
+    "cutoff_2023": 195.11,
+    "cutoff_2024": 193.77,
+    "cutoff_2025": 194
+  },
+  {
+    "id": "col_sastra_cse_BC",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_cse",
+    "category": "BC",
+    "cutoff_2023": 191.07,
+    "cutoff_2024": 191.01,
+    "cutoff_2025": 191.5
+  },
+  {
+    "id": "col_sastra_cse_BCM",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_cse",
+    "category": "BCM",
+    "cutoff_2023": 189.96,
+    "cutoff_2024": 190.59,
+    "cutoff_2025": 190
+  },
+  {
+    "id": "col_sastra_cse_MBC",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_cse",
+    "category": "MBC",
+    "cutoff_2023": 189.32,
+    "cutoff_2024": 188.87,
+    "cutoff_2025": 189
+  },
+  {
+    "id": "col_sastra_cse_SC",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_cse",
+    "category": "SC",
+    "cutoff_2023": 179.24,
+    "cutoff_2024": 179.66,
+    "cutoff_2025": 180
+  },
+  {
+    "id": "col_sastra_cse_SCA",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_cse",
+    "category": "SCA",
+    "cutoff_2023": 175.43,
+    "cutoff_2024": 176.25,
+    "cutoff_2025": 176
+  },
+  {
+    "id": "col_sastra_cse_ST",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_cse",
+    "category": "ST",
+    "cutoff_2023": 172.82,
+    "cutoff_2024": 171.48,
+    "cutoff_2025": 172
+  },
+  {
+    "id": "col_sastra_it_OC",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_it",
+    "category": "OC",
+    "cutoff_2023": 192.69,
+    "cutoff_2024": 192.34,
+    "cutoff_2025": 192.5
+  },
+  {
+    "id": "col_sastra_it_BC",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_it",
+    "category": "BC",
+    "cutoff_2023": 189.02,
+    "cutoff_2024": 190.4,
+    "cutoff_2025": 190
+  },
+  {
+    "id": "col_sastra_it_BCM",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_it",
+    "category": "BCM",
+    "cutoff_2023": 188.62,
+    "cutoff_2024": 188.52,
+    "cutoff_2025": 188.5
+  },
+  {
+    "id": "col_sastra_it_MBC",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_it",
+    "category": "MBC",
+    "cutoff_2023": 186.32,
+    "cutoff_2024": 187.27,
+    "cutoff_2025": 187.5
+  },
+  {
+    "id": "col_sastra_it_SC",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_it",
+    "category": "SC",
+    "cutoff_2023": 178.07,
+    "cutoff_2024": 178.68,
+    "cutoff_2025": 178.5
+  },
+  {
+    "id": "col_sastra_it_SCA",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_it",
+    "category": "SCA",
+    "cutoff_2023": 174.78,
+    "cutoff_2024": 175.04,
+    "cutoff_2025": 174.5
+  },
+  {
+    "id": "col_sastra_it_ST",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_it",
+    "category": "ST",
+    "cutoff_2023": 171.51,
+    "cutoff_2024": 170.68,
+    "cutoff_2025": 170.5
+  },
+  {
+    "id": "col_sastra_ece_OC",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_ece",
+    "category": "OC",
+    "cutoff_2023": 192.37,
+    "cutoff_2024": 191.81,
+    "cutoff_2025": 192
+  },
+  {
+    "id": "col_sastra_ece_BC",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_ece",
+    "category": "BC",
+    "cutoff_2023": 190.06,
+    "cutoff_2024": 189.29,
+    "cutoff_2025": 189.5
+  },
+  {
+    "id": "col_sastra_ece_BCM",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_ece",
+    "category": "BCM",
+    "cutoff_2023": 186.99,
+    "cutoff_2024": 187.97,
+    "cutoff_2025": 188
+  },
+  {
+    "id": "col_sastra_ece_MBC",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_ece",
+    "category": "MBC",
+    "cutoff_2023": 188.21,
+    "cutoff_2024": 187.54,
+    "cutoff_2025": 187
+  },
+  {
+    "id": "col_sastra_ece_SC",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_ece",
+    "category": "SC",
+    "cutoff_2023": 177.93,
+    "cutoff_2024": 177.5,
+    "cutoff_2025": 178
+  },
+  {
+    "id": "col_sastra_ece_SCA",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_ece",
+    "category": "SCA",
+    "cutoff_2023": 175.14,
+    "cutoff_2024": 173.87,
+    "cutoff_2025": 174
+  },
+  {
+    "id": "col_sastra_ece_ST",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_ece",
+    "category": "ST",
+    "cutoff_2023": 170.73,
+    "cutoff_2024": 169.37,
+    "cutoff_2025": 170
+  },
+  {
+    "id": "col_sastra_eee_OC",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_eee",
+    "category": "OC",
+    "cutoff_2023": 188.62,
+    "cutoff_2024": 189.86,
+    "cutoff_2025": 189.5
+  },
+  {
+    "id": "col_sastra_eee_BC",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_eee",
+    "category": "BC",
+    "cutoff_2023": 186.42,
+    "cutoff_2024": 187.73,
+    "cutoff_2025": 187
+  },
+  {
+    "id": "col_sastra_eee_BCM",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_eee",
+    "category": "BCM",
+    "cutoff_2023": 186.39,
+    "cutoff_2024": 185.98,
+    "cutoff_2025": 185.5
+  },
+  {
+    "id": "col_sastra_eee_MBC",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_eee",
+    "category": "MBC",
+    "cutoff_2023": 185.7,
+    "cutoff_2024": 184.61,
+    "cutoff_2025": 184.5
+  },
+  {
+    "id": "col_sastra_eee_SC",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_eee",
+    "category": "SC",
+    "cutoff_2023": 176.03,
+    "cutoff_2024": 175.18,
+    "cutoff_2025": 175.5
+  },
+  {
+    "id": "col_sastra_eee_SCA",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_eee",
+    "category": "SCA",
+    "cutoff_2023": 170.6,
+    "cutoff_2024": 171.77,
+    "cutoff_2025": 171.5
+  },
+  {
+    "id": "col_sastra_eee_ST",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_eee",
+    "category": "ST",
+    "cutoff_2023": 168.26,
+    "cutoff_2024": 166.98,
+    "cutoff_2025": 167.5
+  },
+  {
+    "id": "col_sastra_mech_OC",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_mech",
+    "category": "OC",
+    "cutoff_2023": 184.04,
+    "cutoff_2024": 182.5,
+    "cutoff_2025": 183
+  },
+  {
+    "id": "col_sastra_mech_BC",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_mech",
+    "category": "BC",
+    "cutoff_2023": 180.88,
+    "cutoff_2024": 180.24,
+    "cutoff_2025": 180.5
+  },
+  {
+    "id": "col_sastra_mech_BCM",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_mech",
+    "category": "BCM",
+    "cutoff_2023": 178.78,
+    "cutoff_2024": 178.68,
+    "cutoff_2025": 179
+  },
+  {
+    "id": "col_sastra_mech_MBC",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_mech",
+    "category": "MBC",
+    "cutoff_2023": 178.53,
+    "cutoff_2024": 177.46,
+    "cutoff_2025": 178
+  },
+  {
+    "id": "col_sastra_mech_SC",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_mech",
+    "category": "SC",
+    "cutoff_2023": 169.02,
+    "cutoff_2024": 168.35,
+    "cutoff_2025": 169
+  },
+  {
+    "id": "col_sastra_mech_SCA",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_mech",
+    "category": "SCA",
+    "cutoff_2023": 163.87,
+    "cutoff_2024": 164.8,
+    "cutoff_2025": 165
+  },
+  {
+    "id": "col_sastra_mech_ST",
+    "college_id": "col_sastra",
+    "course_id": "col_sastra_mech",
+    "category": "ST",
+    "cutoff_2023": 159.88,
+    "cutoff_2024": 160.54,
+    "cutoff_2025": 161
+  }
+]

@@ -1,0 +1,677 @@
+[
+  {
+    "id": "col_ceg_cse",
+    "college_id": "col_ceg",
+    "course_name": "B.E. Computer Science & Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 120,
+    "annual_fee": 55000
+  },
+  {
+    "id": "col_ceg_it",
+    "college_id": "col_ceg",
+    "course_name": "B.Tech. Information Technology",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 105,
+    "annual_fee": 55000
+  },
+  {
+    "id": "col_ceg_ece",
+    "college_id": "col_ceg",
+    "course_name": "B.E. Electronics & Communication Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 90,
+    "annual_fee": 50000
+  },
+  {
+    "id": "col_ceg_eee",
+    "college_id": "col_ceg",
+    "course_name": "B.E. Electrical & Electronics Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 75,
+    "annual_fee": 48000
+  },
+  {
+    "id": "col_ceg_mech",
+    "college_id": "col_ceg",
+    "course_name": "B.E. Mechanical Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 60,
+    "annual_fee": 45000
+  },
+  {
+    "id": "col_mit_cse",
+    "college_id": "col_mit",
+    "course_name": "B.E. Computer Science & Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 120,
+    "annual_fee": 55000
+  },
+  {
+    "id": "col_mit_it",
+    "college_id": "col_mit",
+    "course_name": "B.Tech. Information Technology",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 105,
+    "annual_fee": 55000
+  },
+  {
+    "id": "col_mit_ece",
+    "college_id": "col_mit",
+    "course_name": "B.E. Electronics & Communication Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 90,
+    "annual_fee": 50000
+  },
+  {
+    "id": "col_mit_eee",
+    "college_id": "col_mit",
+    "course_name": "B.E. Electrical & Electronics Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 75,
+    "annual_fee": 48000
+  },
+  {
+    "id": "col_mit_mech",
+    "college_id": "col_mit",
+    "course_name": "B.E. Mechanical Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 60,
+    "annual_fee": 45000
+  },
+  {
+    "id": "col_psg_cse",
+    "college_id": "col_psg",
+    "course_name": "B.E. Computer Science & Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 120,
+    "annual_fee": 150000
+  },
+  {
+    "id": "col_psg_it",
+    "college_id": "col_psg",
+    "course_name": "B.Tech. Information Technology",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 105,
+    "annual_fee": 145000
+  },
+  {
+    "id": "col_psg_ece",
+    "college_id": "col_psg",
+    "course_name": "B.E. Electronics & Communication Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 90,
+    "annual_fee": 135000
+  },
+  {
+    "id": "col_psg_eee",
+    "college_id": "col_psg",
+    "course_name": "B.E. Electrical & Electronics Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 75,
+    "annual_fee": 125000
+  },
+  {
+    "id": "col_psg_mech",
+    "college_id": "col_psg",
+    "course_name": "B.E. Mechanical Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 60,
+    "annual_fee": 110000
+  },
+  {
+    "id": "col_ssn_cse",
+    "college_id": "col_ssn",
+    "course_name": "B.E. Computer Science & Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 120,
+    "annual_fee": 150000
+  },
+  {
+    "id": "col_ssn_it",
+    "college_id": "col_ssn",
+    "course_name": "B.Tech. Information Technology",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 105,
+    "annual_fee": 145000
+  },
+  {
+    "id": "col_ssn_ece",
+    "college_id": "col_ssn",
+    "course_name": "B.E. Electronics & Communication Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 90,
+    "annual_fee": 135000
+  },
+  {
+    "id": "col_ssn_eee",
+    "college_id": "col_ssn",
+    "course_name": "B.E. Electrical & Electronics Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 75,
+    "annual_fee": 125000
+  },
+  {
+    "id": "col_ssn_mech",
+    "college_id": "col_ssn",
+    "course_name": "B.E. Mechanical Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 60,
+    "annual_fee": 110000
+  },
+  {
+    "id": "col_tce_cse",
+    "college_id": "col_tce",
+    "course_name": "B.E. Computer Science & Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 120,
+    "annual_fee": 55000
+  },
+  {
+    "id": "col_tce_it",
+    "college_id": "col_tce",
+    "course_name": "B.Tech. Information Technology",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 105,
+    "annual_fee": 55000
+  },
+  {
+    "id": "col_tce_ece",
+    "college_id": "col_tce",
+    "course_name": "B.E. Electronics & Communication Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 90,
+    "annual_fee": 50000
+  },
+  {
+    "id": "col_tce_eee",
+    "college_id": "col_tce",
+    "course_name": "B.E. Electrical & Electronics Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 75,
+    "annual_fee": 48000
+  },
+  {
+    "id": "col_tce_mech",
+    "college_id": "col_tce",
+    "course_name": "B.E. Mechanical Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 60,
+    "annual_fee": 45000
+  },
+  {
+    "id": "col_cit_cbe_cse",
+    "college_id": "col_cit_cbe",
+    "course_name": "B.E. Computer Science & Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 120,
+    "annual_fee": 55000
+  },
+  {
+    "id": "col_cit_cbe_it",
+    "college_id": "col_cit_cbe",
+    "course_name": "B.Tech. Information Technology",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 105,
+    "annual_fee": 55000
+  },
+  {
+    "id": "col_cit_cbe_ece",
+    "college_id": "col_cit_cbe",
+    "course_name": "B.E. Electronics & Communication Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 90,
+    "annual_fee": 50000
+  },
+  {
+    "id": "col_cit_cbe_eee",
+    "college_id": "col_cit_cbe",
+    "course_name": "B.E. Electrical & Electronics Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 75,
+    "annual_fee": 48000
+  },
+  {
+    "id": "col_cit_cbe_mech",
+    "college_id": "col_cit_cbe",
+    "course_name": "B.E. Mechanical Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 60,
+    "annual_fee": 45000
+  },
+  {
+    "id": "col_gct_cbe_cse",
+    "college_id": "col_gct_cbe",
+    "course_name": "B.E. Computer Science & Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 120,
+    "annual_fee": 55000
+  },
+  {
+    "id": "col_gct_cbe_it",
+    "college_id": "col_gct_cbe",
+    "course_name": "B.Tech. Information Technology",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 105,
+    "annual_fee": 55000
+  },
+  {
+    "id": "col_gct_cbe_ece",
+    "college_id": "col_gct_cbe",
+    "course_name": "B.E. Electronics & Communication Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 90,
+    "annual_fee": 50000
+  },
+  {
+    "id": "col_gct_cbe_eee",
+    "college_id": "col_gct_cbe",
+    "course_name": "B.E. Electrical & Electronics Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 75,
+    "annual_fee": 48000
+  },
+  {
+    "id": "col_gct_cbe_mech",
+    "college_id": "col_gct_cbe",
+    "course_name": "B.E. Mechanical Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 60,
+    "annual_fee": 45000
+  },
+  {
+    "id": "col_kct_cse",
+    "college_id": "col_kct",
+    "course_name": "B.E. Computer Science & Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 120,
+    "annual_fee": 150000
+  },
+  {
+    "id": "col_kct_it",
+    "college_id": "col_kct",
+    "course_name": "B.Tech. Information Technology",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 105,
+    "annual_fee": 145000
+  },
+  {
+    "id": "col_kct_ece",
+    "college_id": "col_kct",
+    "course_name": "B.E. Electronics & Communication Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 90,
+    "annual_fee": 135000
+  },
+  {
+    "id": "col_kct_eee",
+    "college_id": "col_kct",
+    "course_name": "B.E. Electrical & Electronics Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 75,
+    "annual_fee": 125000
+  },
+  {
+    "id": "col_kct_mech",
+    "college_id": "col_kct",
+    "course_name": "B.E. Mechanical Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 60,
+    "annual_fee": 110000
+  },
+  {
+    "id": "col_cit_chn_cse",
+    "college_id": "col_cit_chn",
+    "course_name": "B.E. Computer Science & Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 120,
+    "annual_fee": 150000
+  },
+  {
+    "id": "col_cit_chn_it",
+    "college_id": "col_cit_chn",
+    "course_name": "B.Tech. Information Technology",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 105,
+    "annual_fee": 145000
+  },
+  {
+    "id": "col_cit_chn_ece",
+    "college_id": "col_cit_chn",
+    "course_name": "B.E. Electronics & Communication Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 90,
+    "annual_fee": 135000
+  },
+  {
+    "id": "col_cit_chn_eee",
+    "college_id": "col_cit_chn",
+    "course_name": "B.E. Electrical & Electronics Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 75,
+    "annual_fee": 125000
+  },
+  {
+    "id": "col_cit_chn_mech",
+    "college_id": "col_cit_chn",
+    "course_name": "B.E. Mechanical Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 60,
+    "annual_fee": 110000
+  },
+  {
+    "id": "col_rec_cse",
+    "college_id": "col_rec",
+    "course_name": "B.E. Computer Science & Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 120,
+    "annual_fee": 150000
+  },
+  {
+    "id": "col_rec_it",
+    "college_id": "col_rec",
+    "course_name": "B.Tech. Information Technology",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 105,
+    "annual_fee": 145000
+  },
+  {
+    "id": "col_rec_ece",
+    "college_id": "col_rec",
+    "course_name": "B.E. Electronics & Communication Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 90,
+    "annual_fee": 135000
+  },
+  {
+    "id": "col_rec_eee",
+    "college_id": "col_rec",
+    "course_name": "B.E. Electrical & Electronics Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 75,
+    "annual_fee": 125000
+  },
+  {
+    "id": "col_rec_mech",
+    "college_id": "col_rec",
+    "course_name": "B.E. Mechanical Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 60,
+    "annual_fee": 110000
+  },
+  {
+    "id": "col_mepco_cse",
+    "college_id": "col_mepco",
+    "course_name": "B.E. Computer Science & Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 120,
+    "annual_fee": 150000
+  },
+  {
+    "id": "col_mepco_it",
+    "college_id": "col_mepco",
+    "course_name": "B.Tech. Information Technology",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 105,
+    "annual_fee": 145000
+  },
+  {
+    "id": "col_mepco_ece",
+    "college_id": "col_mepco",
+    "course_name": "B.E. Electronics & Communication Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 90,
+    "annual_fee": 135000
+  },
+  {
+    "id": "col_mepco_eee",
+    "college_id": "col_mepco",
+    "course_name": "B.E. Electrical & Electronics Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 75,
+    "annual_fee": 125000
+  },
+  {
+    "id": "col_mepco_mech",
+    "college_id": "col_mepco",
+    "course_name": "B.E. Mechanical Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 60,
+    "annual_fee": 110000
+  },
+  {
+    "id": "col_svce_cse",
+    "college_id": "col_svce",
+    "course_name": "B.E. Computer Science & Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 120,
+    "annual_fee": 150000
+  },
+  {
+    "id": "col_svce_it",
+    "college_id": "col_svce",
+    "course_name": "B.Tech. Information Technology",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 105,
+    "annual_fee": 145000
+  },
+  {
+    "id": "col_svce_ece",
+    "college_id": "col_svce",
+    "course_name": "B.E. Electronics & Communication Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 90,
+    "annual_fee": 135000
+  },
+  {
+    "id": "col_svce_eee",
+    "college_id": "col_svce",
+    "course_name": "B.E. Electrical & Electronics Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 75,
+    "annual_fee": 125000
+  },
+  {
+    "id": "col_svce_mech",
+    "college_id": "col_svce",
+    "course_name": "B.E. Mechanical Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 60,
+    "annual_fee": 110000
+  },
+  {
+    "id": "col_sairam_cse",
+    "college_id": "col_sairam",
+    "course_name": "B.E. Computer Science & Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 120,
+    "annual_fee": 150000
+  },
+  {
+    "id": "col_sairam_it",
+    "college_id": "col_sairam",
+    "course_name": "B.Tech. Information Technology",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 105,
+    "annual_fee": 145000
+  },
+  {
+    "id": "col_sairam_ece",
+    "college_id": "col_sairam",
+    "course_name": "B.E. Electronics & Communication Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 90,
+    "annual_fee": 135000
+  },
+  {
+    "id": "col_sairam_eee",
+    "college_id": "col_sairam",
+    "course_name": "B.E. Electrical & Electronics Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 75,
+    "annual_fee": 125000
+  },
+  {
+    "id": "col_sairam_mech",
+    "college_id": "col_sairam",
+    "course_name": "B.E. Mechanical Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 60,
+    "annual_fee": 110000
+  },
+  {
+    "id": "col_gct_tanjore_cse",
+    "college_id": "col_gct_tanjore",
+    "course_name": "B.E. Computer Science & Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 120,
+    "annual_fee": 55000
+  },
+  {
+    "id": "col_gct_tanjore_it",
+    "college_id": "col_gct_tanjore",
+    "course_name": "B.Tech. Information Technology",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 105,
+    "annual_fee": 55000
+  },
+  {
+    "id": "col_gct_tanjore_ece",
+    "college_id": "col_gct_tanjore",
+    "course_name": "B.E. Electronics & Communication Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 90,
+    "annual_fee": 50000
+  },
+  {
+    "id": "col_gct_tanjore_eee",
+    "college_id": "col_gct_tanjore",
+    "course_name": "B.E. Electrical & Electronics Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 75,
+    "annual_fee": 48000
+  },
+  {
+    "id": "col_gct_tanjore_mech",
+    "college_id": "col_gct_tanjore",
+    "course_name": "B.E. Mechanical Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 60,
+    "annual_fee": 45000
+  },
+  {
+    "id": "col_sastra_cse",
+    "college_id": "col_sastra",
+    "course_name": "B.E. Computer Science & Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 120,
+    "annual_fee": 150000
+  },
+  {
+    "id": "col_sastra_it",
+    "college_id": "col_sastra",
+    "course_name": "B.Tech. Information Technology",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 105,
+    "annual_fee": 145000
+  },
+  {
+    "id": "col_sastra_ece",
+    "college_id": "col_sastra",
+    "course_name": "B.E. Electronics & Communication Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 90,
+    "annual_fee": 135000
+  },
+  {
+    "id": "col_sastra_eee",
+    "college_id": "col_sastra",
+    "course_name": "B.E. Electrical & Electronics Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 75,
+    "annual_fee": 125000
+  },
+  {
+    "id": "col_sastra_mech",
+    "college_id": "col_sastra",
+    "course_name": "B.E. Mechanical Engineering",
+    "course_type": "engineering",
+    "duration": 4,
+    "seats_available": 60,
+    "annual_fee": 110000
+  }
+]
